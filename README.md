@@ -19,6 +19,7 @@ What today's trends in Korea, Japan and the US mean for small and mid-sized comp
 
 | Date | Posts |
 |---|---|
+| 2026-12-18 | [해남 배추 수출, 프랑스 첫 선적: 중소 수출기업의 서류 업무는 어떻게 줄이나](posts/2026-12-18/README.md#ko) / [山陽線の運転見合わせの原因は線路のくぼみ：巡回点検の記録を早く届けるには](posts/2026-12-18/README.md#ja) / [New Oreo logo in 2027: what a packaging change costs a small or mid-sized company](posts/2026-12-18/README.md#en) |
 | 2026-12-17 | [앤트로픽 클로드 '모델 라우터'란? 중소기업 업무 자동화에 주는 의미](posts/2026-12-17/README.md#ko) / [日銀 利上げで政策金利1.5％へ：中小企業が今見直すべき手作業](posts/2026-12-17/README.md#ja) / [Why is Chipotle removing nonstick grill plates, and what does a fast process change take?](posts/2026-12-17/README.md#en) |
 
 ## How each post is made

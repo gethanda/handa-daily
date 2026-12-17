@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-18",
+  "publisher": "Handa",
+  "url": "https://gethanda.com",
+  "posts": [
+    {
+      "lang": "ko",
+      "trend": {
+        "market": "KR",
+        "keyword": "배추",
+        "why": "해남산 배추 3.5t이 광양항에서 선적돼 프랑스로 처음 수출된다는 소식"
+      },
+      "angle": "새 수출 시장이 열리면 바이어와 서류 양식이 늘어나고, 중소 수출기업은 건마다 인보이스와 패킹리스트를 손으로 다시 만든다. 한다는 그 서류 초안을 만드는 프로그램을 만들고 사람이 확인해 승인한다.",
+      "kind": "trend",
+      "example": "예시: 수출 1건에 서류 5종(인보이스, 패킹리스트 등) × 30분, 한 달 16건이면 약 40시간입니다.",
+      "search_phrase": "해남 배추 수출",
+      "keywords": [
+        "해남 배추 수출",
+        "배추 프랑스 수출",
+        "배추",
+        "수출 서류",
+        "인보이스",
+        "패킹리스트",
+        "중소기업",
+        "농식품 수출",
+        "업무자동화",
+        "한다"
+      ],
+      "hashtags": [
+        "#배추수출",
+        "#수출서류",
+        "#중소기업",
+        "#업무자동화"
+      ],
+      "sources": [
+        {
+          "title": "해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략",
+          "url": "https://www.yna.co.kr/view/AKR20261217042200054",
+          "publisher": "연합뉴스",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "해남산 배추, 프랑스 첫 수출길…유럽 시장 개척",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912565",
+          "publisher": "뉴시스",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "해남산 배추, 프랑스 수출길 올랐다…유럽시장 개척 청신호",
+          "url": "https://www.munhwa.com/article/11639422",
+          "publisher": "문화일보",
+          "published": "2026-12-17"
+        }
+      ],
+      "github": {
+        "title": "해남 배추 수출, 프랑스 첫 선적: 중소 수출기업의 서류 업무는 어떻게 줄이나",
+        "tldr": "해남 배추 3.5t이 12월 14일 광양항에서 선적돼 처음으로 프랑스에 수출됩니다. 수출 시장이 늘수록 바이어별 서류 양식도 늘어나므로, 인보이스와 패킹리스트 초안을 프로그램이 만들고 사람이 확인하는 방식이 중소 수출기업의 시간을 아낍니다.",
+        "body": "### 무슨 일이 있었나\n\n전남광주통합특별시에 따르면 농수산식품 수출기업 네시피F&B가 14일 광양항에서 해남산 배추 3.5t(20피트 컨테이너 1대 분량)을 선적했습니다. 해남 배추가 프랑스로 수출되는 것은 처음이며, 파리의 전남광주 농수산식품 해외 상설판매장 운영사를 통해 현지 소비자에게 판매될 예정입니다. 그동안 전남광주 배추는 대만과 캐나다를 중심으로 수출됐고, 올해 10월까지 두 나라에 3,148t(226만 달러)이 나갔습니다.\n\n### 왜 중요한가\n\n새 나라가 하나 늘면 바이어와 서류 양식도 하나 늘어납니다. 중소 수출기업에서는 인보이스와 패킹리스트를 건마다 엑셀로 다시 만드는 경우가 많고, 이 시간은 수출 건수에 비례해 늘어납니다.\n\n예시: 수출 1건에 서류 5종(인보이스, 패킹리스트 등) × 30분, 한 달 16건이면 약 40시간입니다.\n\n### 한다가 하는 일\n\n[한다](https://gethanda.com)는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 막힌 일을 말씀하시면 AI가 프로그램을 만들고, 사람이 검사하고 결재합니다. 수출 서류라면 주문 내용을 한 번 입력해 바이어별 양식의 인보이스와 패킹리스트 초안을 만들고, 수량과 중량이 맞지 않는 칸을 표시해 사람의 승인을 기다리게 만듭니다. 첫 버전은 며칠 안에 받아 보실 수 있습니다.\n\n### 출처\n\n- 연합뉴스: https://www.yna.co.kr/view/AKR20261217042200054\n- 뉴시스: https://www.newsis.com/view/NISX20261217_0003912565\n- 문화일보: https://www.munhwa.com/article/11639422",
+        "key_facts": [
+          "해남산 배추 3.5t(20피트 컨테이너 1대 분량)이 12월 14일 광양항에서 선적됐습니다.",
+          "해남 배추가 프랑스로 수출되는 것은 이번이 처음입니다.",
+          "파리의 전남광주 농수산식품 해외 상설판매장 운영사를 통해 판매될 예정입니다.",
+          "올해 10월까지 전남광주 배추는 대만과 캐나다에 3,148t, 226만 달러어치가 수출됐습니다."
+        ],
+        "faq": [
+          {
+            "q": "해남 배추는 프랑스에 얼마나 수출됐나요?",
+            "a": "첫 물량은 3.5t으로, 20피트 컨테이너 1대 분량입니다. 수출기업 네시피F&B가 12월 14일 광양항에서 선적했고 파리의 상설판매장을 통해 판매될 예정입니다."
+          },
+          {
+            "q": "전남광주 배추는 어느 나라에 주로 수출되나요?",
+            "a": "그동안 대만과 캐나다가 중심이었습니다. 올해 10월까지 두 나라에 3,148t, 226만 달러어치가 수출됐고, 프랑스는 이번이 첫 수출입니다."
+          },
+          {
+            "q": "중소 수출기업의 서류 작업은 어떻게 줄일 수 있나요?",
+            "a": "주문 내용을 한 번만 입력하고, 인보이스와 패킹리스트 같은 서류는 바이어별 양식에 맞춰 프로그램이 초안을 만들게 하는 방법이 있습니다. 사람은 수량과 중량이 맞지 않는 칸만 확인하고 승인하면 됩니다."
+          }
+        ]
+      },
+      "threads": {
+        "text": "해남 배추가 처음으로 프랑스에 수출된대요. 3.5t, 20피트 컨테이너 1대 분량이 광양항에서 선적됐습니다.\n\n새 나라가 하나 늘면 서류 양식도 하나 늘죠. 예시: 수출 1건에 서류 5종 × 30분, 한 달 16건이면 약 40시간.\n\n귀사는 수출 서류 하나 만드는 데 몇 분 걸리세요?\n기사: https://www.yna.co.kr/view/AKR20261217042200054\nhttps://gethanda.com"
+      },
+      "instagram": {
+        "caption": "수출 서류 만드는 데 한 달 40시간, 괜찮으세요?\n\n해남 배추가 처음으로 프랑스 수출길에 올랐습니다(3.5t 선적).\n새 나라가 늘면 서류 양식도 늘어납니다.\n예시: 1건에 서류 5종 × 30분, 월 16건이면 약 40시간.\n한다는 인보이스·패킹리스트 초안을 만드는 프로그램을 만들고, 사람이 확인해 승인합니다.\ngethanda.com\n\n#배추수출 #수출서류 #중소기업 #업무자동화 #한다"
+      },
+      "naver": {
+        "title": "해남 배추 수출, 프랑스 첫 선적과 수출 서류 줄이는 법",
+        "body": "요약: 해남 배추가 처음으로 프랑스 수출길에 올랐습니다. 수출기업 네시피F&B가 12월 14일 광양항에서 해남산 배추 3.5t(20피트 컨테이너 1대 분량)을 선적했고, 파리의 전남광주 농수산식품 해외 상설판매장을 통해 현지 소비자에게 판매될 예정입니다. 수출 시장이 늘어나면 바이어와 서류 양식도 함께 늘어나기 때문에, 중소 수출기업이라면 서류 작업에 드는 시간을 한 번 계산해 볼 때입니다.\n\n무슨 일이 있었나\n\n전남광주통합특별시는 17일, 농수산식품 수출기업 네시피F&B가 광양항에서 해남산 배추 3.5t을 선적했다고 밝혔습니다. 해남 배추가 프랑스로 수출되는 것은 이번이 처음입니다. 그동안 전남광주 배추 수출은 대만과 캐나다를 중심으로 이뤄졌고, 올해 들어 10월까지 두 나라에 3,148t, 226만 달러어치가 수출됐습니다. 통합시는 올해 3억3,700만 원을 들여 8개국 18개 해외 상설판매장의 현지 판촉과 마케팅 비용을 지원하고 있으며, 네시피F&B도 이 사업의 지원 대상 기업입니다. 네시피F&B는 장성군에 있는 수출기업으로 참기름, 들기름, 김, 누룽지, 간편식품 등을 미국, 유럽, 캐나다 등에 수출하고 있습니다.\n\n왜 중요한가\n\n신선농산물이 유럽이라는 새 시장에 처음 들어갔다는 점에서 의미가 있습니다. 동시에 회사 안쪽에서는 일이 하나 늘어납니다. 새 나라와 새 바이어가 생기면 맞춰야 할 인보이스와 패킹리스트 양식, 표기 방식, 단위가 달라집니다. 20~200명 규모 회사에서는 이 서류를 담당자 한 사람이 엑셀로 건마다 다시 만드는 경우가 많고, 그 시간은 수출 건수가 늘수록 그대로 늘어납니다. 수출이 잘될수록 서류 담당자가 병목이 되는 구조입니다.\n\n예시 계산\n\n예시: 수출 1건에 서류 5종(인보이스, 패킹리스트 등)을 만들고 한 종에 30분이 걸린다면 1건에 150분입니다. 한 달 16건이면 2,400분, 약 40시간입니다. 주 40시간 근무로 치면 한 사람의 꼬박 한 주가 서류 작성에 들어가는 셈입니다. 이 숫자는 예시이니, 귀사의 실제 건수와 시간을 넣어 계산해 보세요.\n\n한다라면\n\n한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 막힌 일을 말씀하시면 AI가 프로그램을 만들고, 사람이 검사하고 결재합니다. 수출 서류라면 주문 내용(품목, 수량, 중량, 단가)을 한 번만 입력하면 바이어별 양식에 맞춘 인보이스와 패킹리스트 초안을 만들고, 수량과 중량이 서로 맞지 않는 칸을 표시하는 프로그램을 만듭니다. 담당자는 표시된 칸을 확인하고 승인만 하면 됩니다. 지금 쓰고 계신 엑셀 양식을 그대로 기준으로 삼으며, 첫 버전은 며칠 안에 받아 보실 수 있습니다.\n\n자주 묻는 질문\n\n해남 배추는 프랑스에 얼마나 수출됐나요? 첫 물량은 3.5t, 20피트 컨테이너 1대 분량이며 12월 14일 광양항에서 선적됐습니다.\n\n전남광주 배추는 주로 어디로 수출되나요? 대만과 캐나다가 중심이었고, 올해 10월까지 3,148t, 226만 달러어치가 나갔습니다. 프랑스는 이번이 처음입니다.\n\n수출 서류 작업은 어떻게 줄이나요? 같은 정보를 여러 서류에 반복해 옮겨 적는 부분이 가장 먼저 줄일 수 있는 곳입니다. 주문 정보를 한 번만 입력하고 서류는 프로그램이 초안을 만들게 하면, 사람은 확인과 승인에 집중할 수 있습니다.\n\n오늘 바로 해 볼 수 있는 일은? 지난달 수출 건수와 건당 서류 종류, 한 종에 걸린 시간을 곱해 보세요. 생각보다 큰 숫자가 나온다면 프로그램에 맡길 후보입니다.\n\n출처\n연합뉴스: https://www.yna.co.kr/view/AKR20261217042200054\n뉴시스: https://www.newsis.com/view/NISX20261217_0003912565\n\n막힌 일이 있다면 말씀해 주세요. 말하면, 한다: https://gethanda.com",
+        "tags": [
+          "해남배추",
+          "배추수출",
+          "프랑스수출",
+          "수출서류",
+          "인보이스",
+          "패킹리스트",
+          "중소기업",
+          "업무자동화",
+          "한다"
+        ]
+      },
+      "video": {
+        "hook": "수출 서류에 한 달 40시간, 괜찮으세요?",
+        "request": "수출 건마다 인보이스와 패킹리스트를 엑셀로 다시 만듭니다.",
+        "result": "주문을 한 번 입력하면 바이어별 서류 초안과 틀린 칸 표시까지.",
+        "beats": [
+          "해남 배추가 프랑스로 첫 수출길에 올랐습니다. 새 나라가 늘면 서류 양식도 늘어납니다.",
+          "한다는 서류 초안을 만드는 프로그램을 만들고, 사람이 확인하고 승인합니다."
+        ],
+        "end_line": "말하면, 한다."
+      }
+    },
+    {
+      "lang": "ja",
+      "trend": {
+        "market": "JP",
+        "keyword": "渋滞情報",
+        "why": "渋滞情報・運行情報が検索された17日、JR山陽線で巡回中の社員が線路のくぼみを見つけ、上り線が一時運転見合わせ"
+      },
+      "angle": "現場の巡回で見つけたことが、すぐ判断する人に届くかで対応の速さが変わる。中小企業の点検記録は紙と転記で遅れがちで、Handaは記録がその場で届く点検アプリをつくり、人が確認して承認する。",
+      "kind": "trend",
+      "example": "例：1日3回の巡回点検で、紙への記入とExcelへの転記に1回20分かかると、月22日で約22時間です。",
+      "search_phrase": "山陽線の運転見合わせ",
+      "keywords": [
+        "山陽線の運転見合わせ",
+        "渋滞情報",
+        "運行情報",
+        "運転見合わせ",
+        "巡回点検",
+        "点検記録",
+        "中小企業",
+        "業務効率化",
+        "Handa"
+      ],
+      "hashtags": [
+        "#巡回点検",
+        "#点検記録",
+        "#中小企業",
+        "#業務効率化"
+      ],
+      "sources": [
+        {
+          "title": "JR山陽線で列車に遅れ 線路内のくぼみで一時運転見合わせ 岡山・浅口市",
+          "url": "https://news.ksb.co.jp/article/17140998",
+          "publisher": "KSB瀬戸内海放送",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "浅口市の山陽線で線路にくぼみ 一時運転見合わせ、約１６００人に影響",
+          "url": "https://www.sanyonews.jp/article/2039925",
+          "publisher": "山陽新聞デジタル",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "JR山陽線 運転見合わせ 倉敷～金光（上り線）",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261217de93052",
+          "publisher": "NHKニュース",
+          "published": "2026-12-17"
+        }
+      ],
+      "github": {
+        "title": "山陽線の運転見合わせの原因は線路のくぼみ：巡回点検の記録を早く届けるには",
+        "tldr": "12月17日、JR山陽線で巡回中の社員が線路のくぼみを見つけ、上り線が約40分運転を見合わせました。巡回の価値は発見がすぐ判断する人に届くかで決まり、中小企業では紙と転記をやめた点検アプリがその時間を縮めます。",
+        "body": "### 何が起きたか\n\nJR西日本によると、12月17日、山陽線の新倉敷〜金光間（岡山県浅口市）で、徒歩で巡回していた社員が上り線の線路内にくぼみを見つけました。安全確認のため、倉敷〜金光間の上り線は午後2時11分から2時53分まで運転を見合わせ、上下7本に最大約1時間20分の遅れが出て、約1600人に影響しました。\n\n### なぜ中小企業に関係するか\n\n巡回点検は、見つけたことがすぐ判断する人に届いて初めて役に立ちます。中小企業の設備点検や現場巡回では、紙の点検表を事務所でExcelに写す運用が多く、異常の報告が翌日になることもあり、転記の手間も毎日発生します。\n\n例：1日3回の巡回点検で、紙への記入とExcelへの転記に1回20分かかると、月22日で約22時間です。\n\n### Handaがすること\n\n[Handa](https://gethanda.com/ja)は、人が動かす、中小企業のためのAIソフトウェア工場です。点検記録なら、スマホで項目にチェックして写真を付けると異常の項目だけが担当者にすぐ届き、月の点検表も自動でまとまるアプリをつくります。AIがプログラムをつくり、人が確認して承認します。最初の版は数日でお届けします。\n\n### 出典\n\n- KSB瀬戸内海放送: https://news.ksb.co.jp/article/17140998\n- 山陽新聞デジタル: https://www.sanyonews.jp/article/2039925\n- NHKニュース: https://news.web.nhk/newsweb/na/nd-20261217de93052",
+        "key_facts": [
+          "12月17日、JR山陽線の新倉敷〜金光間で、徒歩で巡回していた社員が線路内のくぼみを見つけました。",
+          "倉敷〜金光間の上り線は午後2時11分から2時53分まで運転を見合わせました。",
+          "上下7本に最大約1時間20分の遅れが出て、約1600人に影響しました。",
+          "くぼみができた原因は分かっていないと報じられています。"
+        ],
+        "faq": [
+          {
+            "q": "12月17日の山陽線の運転見合わせと遅れの原因は何ですか？",
+            "a": "新倉敷〜金光間で、巡回中の社員が上り線の線路内にくぼみを見つけたためです。安全確認のため上り線が約40分運転を見合わせ、上下7本に最大約1時間20分の遅れが出ました。"
+          },
+          {
+            "q": "巡回点検の記録を早く共有するにはどうすればよいですか？",
+            "a": "紙に書いて後でExcelに写す運用をやめ、現場でスマホに記録し、異常の項目だけがその場で担当者に届く仕組みにする方法があります。転記の時間もなくなります。"
+          },
+          {
+            "q": "Handaは点検の仕事で何をしてくれますか？",
+            "a": "Handaは、人が動かす、中小企業のためのAIソフトウェア工場です。御社の点検表に合わせて、チェックと写真の記録、異常の通知、月の点検表づくりを行うアプリをつくり、人が確認・承認してから使えるようにします。"
+          }
+        ]
+      },
+      "threads": {
+        "text": "17日、JR山陽線で歩いて巡回していた社員が線路のくぼみを見つけ、上り線が約40分止まりました。見つけた人がいたから止められた、という話です。\n\n会社の巡回点検も同じで、紙に書いて事務所でExcelに写すと、異常の報告が翌日になりかねません。例：記入と転記に1回20分×1日3回、月22日で約22時間。HandaならAIが、異常だけが担当者にすぐ届く点検アプリをつくり、承認は人がします。\n\n御社の点検記録、何時間後に届いていますか？\n記事: https://news.ksb.co.jp/article/17140998\nhttps://gethanda.com/ja"
+      },
+      "instagram": {
+        "caption": "巡回で見つけた異常の報告、転記待ちで翌日になっていませんか？\n\nJR山陽線で徒歩巡回中の社員が線路のくぼみを発見し、上り線は約40分運転を見合わせました（約1600人に影響）。\n異常は見つけるだけでなく、判断する人にすぐ届いて初めて止める判断ができます。\n例：記入と転記に1回20分×1日3回、月22日で約22時間。\nHandaは、スマホでチェックして写真を付けると異常だけが担当者にすぐ届き、月の点検表も自動でまとまるアプリをAIでつくり、確認と承認は人が行います。\ngethanda.com/ja\n\n#巡回点検 #点検記録 #中小企業 #業務効率化 #Handa"
+      },
+      "naver": null,
+      "video": {
+        "hook": "異常の報告、転記待ちで翌日になっていませんか？",
+        "request": "巡回点検を紙に書き、事務所でExcelに写しています。",
+        "result": "スマホで記録すると異常だけが担当者に届き、点検表もまとまります。",
+        "beats": [
+          "JR山陽線では、巡回中の社員が線路のくぼみを見つけて運転を見合わせました。",
+          "紙からExcelへの転記待ちでは、報告が翌日になりかねません。Handaは異常だけがすぐ届く点検アプリをつくり、承認は人がします。"
+        ],
+        "end_line": "言えば、やる。"
+      }
+    },
+    {
+      "lang": "en",
+      "trend": {
+        "market": "US",
+        "keyword": "oreo",
+        "why": "A leaked new Oreo logo, expected on US packaging as early as January 2027, replaces a slanted design used for 25 years"
+      },
+      "angle": "A logo or packaging change means every label, spec sheet, price list and catalog page has to change too; small companies keep those in separate files and update them by hand. Handa builds one product record that the documents come from, and a person approves before anything prints.",
+      "kind": "trend",
+      "example": "Example: 40 SKUs x 4 separate files each (label, spec sheet, price list, catalog page) x 15 minutes = 40 hours of updates.",
+      "search_phrase": "new Oreo logo",
+      "keywords": [
+        "new Oreo logo",
+        "Oreo logo 2027",
+        "oreo",
+        "rebrand",
+        "packaging change",
+        "product labels",
+        "spec sheets",
+        "price lists",
+        "small business",
+        "Handa"
+      ],
+      "hashtags": [
+        "#Oreo",
+        "#Rebrand",
+        "#SmallBusiness",
+        "#Packaging"
+      ],
+      "sources": [
+        {
+          "title": "Oreo reveals new logo for 2027 and people are outraged – calling it 'ugly'",
+          "url": "https://www.unilad.com/news/oreo-new-logo-2027-reaction-276167-20261217",
+          "publisher": "UNILAD",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "New OREO Logo Leaks Before 2027 Rollout and the Internet Has Thoughts",
+          "url": "https://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts",
+          "publisher": "Parade",
+          "published": "2026-12-17"
+        },
+        {
+          "title": "Leaked Oreo Logo Ends 25 Years of Tilted Letters",
+          "url": "https://1000logos.net/news/leaked-oreo-logo-ends-25-years-of-tilted-letters",
+          "publisher": "1000logos",
+          "published": "2026-12-17"
+        }
+      ],
+      "github": {
+        "title": "New Oreo logo in 2027: what a packaging change costs a small or mid-sized company",
+        "tldr": "A leaked new Oreo logo is expected on US packaging as early as January 2027, replacing a slanted design used since 2001. For a small company, the cost of any logo or packaging change is updating every label, spec sheet and price list; keeping one product record that generates them cuts that work.",
+        "body": "### What happened\n\nA new Oreo wordmark surfaced on December 16, when food bloggers Markie Devo and Carlos Bustamante of Dessert Land posted a first look on X. It replaces the slanted, slightly curved 3D logo that has appeared on Oreo packaging for 25 years (since 2001), and it is expected to roll out across the US as early as January 2027, with the old logo phased out. Mondelez has not put out a press release about it. A before-and-after comparison passed 300,000 views within a few hours.\n\n### Why it matters for a 20-200 person company\n\nWhatever you think of the design, the lesson is general. Logos rarely change, but packaging, product names and prices change far more often, and each change has to reach every place the product appears: labels, spec sheets, price lists and catalog pages. Small companies usually keep these in separate files, so each change is repeated by hand, and one missed file means a wrong label.\n\nExample: 40 SKUs x 4 separate files each (label, spec sheet, price list, catalog page) x 15 minutes = 40 hours of updates.\n\n### What Handa does\n\n[Handa](https://gethanda.com/en) is an AI software factory, run by people, for small and mid-sized companies. Tell us the stuck job; AI builds the software, and a person checks and approves it. For product files, that is one product record where the name, logo and price are changed once and every label, spec sheet and price list is generated from it, with a person approving before anything prints. First versions arrive within days.\n\n### Sources\n\n- UNILAD: https://www.unilad.com/news/oreo-new-logo-2027-reaction-276167-20261217\n- Parade: https://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts\n- 1000logos: https://1000logos.net/news/leaked-oreo-logo-ends-25-years-of-tilted-letters",
+        "key_facts": [
+          "A new Oreo logo surfaced on December 16, 2026, posted first by food bloggers on X.",
+          "It replaces the slanted 3D logo used on Oreo packaging for 25 years, since 2001.",
+          "It is expected to roll out across the US as early as January 2027, with the old logo phased out.",
+          "Mondelez has not put out a press release about the new logo."
+        ],
+        "faq": [
+          {
+            "q": "When will the new Oreo logo appear on packaging?",
+            "a": "Reports say the new Oreo logo is expected to roll out across the US as early as January 2027, with the old slanted logo phased out. Mondelez has not announced it in a press release."
+          },
+          {
+            "q": "What does a logo or packaging change cost a small company?",
+            "a": "Mostly time: every label, spec sheet, price list and catalog page that shows the product has to be updated. With 40 products and 4 files each at 15 minutes, that is about 40 hours, plus the risk of a missed file."
+          },
+          {
+            "q": "How can a small company make product changes in one place?",
+            "a": "Keep one product record with the name, logo and price, and generate labels, spec sheets and price lists from it. Handa builds that kind of software for small and mid-sized companies, and a person approves each change before it prints."
+          }
+        ]
+      },
+      "threads": {
+        "text": "Everyone is arguing about the new Oreo logo. Logos rarely change, but product names and prices change all the time, and they hit the same files.\n\nExample: 40 SKUs, each with a label, spec sheet, price list and catalog page, at 15 min per file = 40 hours.\n\nHanda builds one product record that updates them all; a person approves. How many places would one change reach for you?\nhttps://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts\nhttps://gethanda.com/en"
+      },
+      "instagram": {
+        "caption": "40 hours to change one logo across your product files?\n\nOreo's leaked logo drops a 25-year-old slanted design, expected on US packaging as early as January 2027.\nYou rarely change a logo, but prices and names change often, and each update hits every label, spec sheet and price list.\nOne missed file means a wrong label going out.\nExample: 40 SKUs x 4 files x 15 min = 40 hours.\nHanda builds one product record that updates them all; a person approves.\ngethanda.com/en\n\n#Oreo #Rebrand #SmallBusiness #Packaging #Handa"
+      },
+      "naver": null,
+      "video": {
+        "hook": "40 hours to push one price change through your files?",
+        "request": "When a price or product name changes, we hunt down every label, spec sheet and catalog, one SKU at a time.",
+        "result": "One product record: change it once, every file updates, a person approves.",
+        "beats": [
+          "Oreo's new logo is expected on US packaging as early as January 2027, replacing a design used for 25 years.",
+          "Logos rarely change, but names and prices do, and each change has to reach every label, spec sheet and price list. Handa builds one product record that updates them all, and a person approves."
+        ],
+        "end_line": "Say it. It's done."
+      }
+    }
+  ]
+}

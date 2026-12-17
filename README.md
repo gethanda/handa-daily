@@ -1,3 +1,14 @@
+<p align="center">
+  <a href="https://gethanda.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/handa-wordmark-dark.svg">
+    <img src=".github/assets/handa-wordmark.svg" alt="Handa" height="56">
+  </picture></a>
+</p>
+
+<p align="center"><b>말하면, 한다.</b> · <b>言えば、やる。</b> · <b>Say it. It's done.</b></p>
+
+<p align="center"><a href="https://gethanda.com">Website</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://github.com/gethanda/handa-daily/releases">Daily videos</a> · <a href="https://github.com/gethanda/handa-daily/discussions">Discussions</a></p>
+
 # Handa Daily
 
 What today's trends in Korea, Japan and the US mean for small and mid-sized companies, in Korean, Japanese and English. By [Handa](https://gethanda.com), an AI software factory run by people.
@@ -9,3 +20,10 @@ What today's trends in Korea, Japan and the US mean for small and mid-sized comp
 | Date | Posts |
 |---|---|
 | 2026-12-17 | [앤트로픽 클로드 '모델 라우터'란? 중소기업 업무 자동화에 주는 의미](posts/2026-12-17/README.md#ko) / [日銀 利上げで政策金利1.5％へ：中小企業が今見直すべき手作業](posts/2026-12-17/README.md#ja) / [Why is Chipotle removing nonstick grill plates, and what does a fast process change take?](posts/2026-12-17/README.md#en) |
+
+## How each post is made
+
+1. **Trends:** the day's top searches in Korea, Japan and the US (Google Trends), minus news about deaths, crime, politics and gossip.
+2. **Sources:** news articles that report the trend; every post links at least two publishers.
+3. **Angle:** what the news means for the everyday work of a small or mid-sized company, and where Handa can help. Facts come only from the sources.
+4. **Formats:** this page (long form with FAQ), a 20–30 second video, and posts on X and LinkedIn.

@@ -1,0 +1,8 @@
+# Handa Daily
+
+> Daily trilingual notes (ko, ja, en) by Handa (https://gethanda.com) on what trending news means for small and mid-sized companies.
+
+## Posts
+- [앤트로픽 클로드 '모델 라우터'란? 중소기업 업무 자동화에 주는 의미](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ko): 모델 라우터는 앤트로픽이 기업용 클로드에 베타로 넣은 기능으로, 업무 성격에 따라 하이쿠·소넷·오퍼스 5.5 중 하나와 추론 수준을 자동으로 고릅니다. 중소기업에게 주는 교훈은 AI를 '가장 좋은 모델'이 아니라 '일에 맞는 도구'로 고르라는 것입니다.
+- [日銀 利上げで政策金利1.5％へ：中小企業が今見直すべき手作業](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ja): 日銀は12月17日からの会合で政策金利を1.25％程度から1.5％程度へ引き上げる方向で議論しています（約31年ぶりの高水準）。借入コストが上がる局面では、FAX注文の打ち直しのような手作業を減らすことが中小企業の利益を守る近道です。
+- [Why is Chipotle removing nonstick grill plates, and what does a fast process change take?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#en): Chipotle nonstick grill plates are being removed from the top plate of grills in about 2,000 restaurants after online backlash, with a new cooking procedure. A change like this only sticks when every checklist, form and record changes with it, which is the software work most small companies have no team for.

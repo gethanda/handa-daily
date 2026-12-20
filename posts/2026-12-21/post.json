@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-21",
+  "publisher": "Handa",
+  "url": "https://gethanda.com",
+  "posts": [
+    {
+      "lang": "ko",
+      "trend": {
+        "market": "KR",
+        "keyword": "삼성e&a",
+        "why": "하나증권이 삼성E&A가 2029년까지 삼성전자 공장 공사를 약 24조원 더 수주할 것으로 추산했다는 보도"
+      },
+      "angle": "반도체 공장 공사가 늘면 배관·설비 협력사에 도면이 먼저 쌓인다. 도면을 가공 목록으로 옮기는 일은 한다가 배관 가공업체와 이미 프로그램으로 바꾼 일이다.",
+      "kind": "trend",
+      "example": "예시: 배관 가공업체가 하루 도면 3장을 받아 장당 40분씩 눈으로 읽고 가공 목록을 엑셀에 옮기면, 하루 2시간, 22일이면 한 달 44시간입니다.",
+      "search_phrase": "삼성E&A",
+      "keywords": [
+        "삼성E&A",
+        "삼성E&A 수주",
+        "삼성E&A 24조",
+        "삼성전자 평택 P5",
+        "테일러 2공장",
+        "반도체 공장 공사",
+        "배관 협력사",
+        "도면 가공 목록",
+        "중소기업 업무 자동화",
+        "한다"
+      ],
+      "hashtags": [
+        "#반도체",
+        "#중소기업",
+        "#배관",
+        "#업무자동화"
+      ],
+      "sources": [
+        {
+          "title": "건설사 다 죽는다는데…반도체 24조 잭팟 터질 회사 정체",
+          "url": "https://www.hankyung.com/article/2026122010427",
+          "publisher": "한국경제",
+          "published": "2026-12-20"
+        },
+        {
+          "title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
+          "publisher": "머니투데이",
+          "published": "2026-12-20"
+        }
+      ],
+      "github": {
+        "title": "삼성E&A 24조원 수주 전망, 반도체 공장 협력사의 도면 일은 어떻게 달라지나",
+        "tldr": "하나증권은 삼성E&A가 2029년까지 삼성전자 공장 공사를 약 24조원 더 수주할 것으로 추산했습니다(2027년 7조, 2028년 10조, 2029년 7조원). 공사가 실제로 늘면 배관·설비 협력사에는 도면을 가공 목록으로 옮기는 일이 먼저 쌓입니다.",
+        "body": "### 무슨 일이 있었나\n\n김승준 하나증권 연구원은 지난 18일 리포트에서 2029년까지 삼성전자가 삼성E&A에 맡길 수 있는 추가 공사 규모를 약 24조원으로 추산했습니다([한국경제](https://www.hankyung.com/article/2026122010427)). 대상은 평택 반도체 공장 P4·P5·P6, 차세대 반도체 연구개발 시설인 기흥 카이로스, 미국 테일러 2공장입니다. 연도별 예상 수주액은 2027년 7조원, 2028년 10조원, 2029년 7조원이며, 목표주가는 8만1000원으로 11.0% 올렸습니다([머니투데이](https://www.mt.co.kr/stock/2026/12/20/2026122010015021413)). 테일러 3기, 용인 4~6기, 광주 2기 같은 잠재 프로젝트는 추정에서 빠졌습니다. 실제 골조 공사가 시작될 수 있는 2029년의 반도체 수급 여건에 따라 사업 추진 여부가 달라질 수 있기 때문입니다.\n\n### 왜 중요한가\n\n건설 경기가 어렵다는 가운데 반도체 공장 공사는 늘어날 전망입니다. 원청의 공사가 늘면 배관·설비 협력사에도 일이 나뉘어 내려가고, 협력사가 먼저 받는 것은 도면입니다. 도면을 읽어 자를 길이와 수량을 정리한 가공 목록으로 옮기는 일은 20~200명 규모 회사에서 대개 몇 사람의 손에 달려 있습니다.\n\n예시: 하루 도면 3장 × 장당 40분 = 하루 2시간, 22일이면 한 달 44시간입니다.\n\n### 한다가 하는 일\n\n[한다](https://gethanda.com)는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 한 배관 가공업체는 전에는 도면을 눈으로 읽고 가공 목록을 엑셀에 입력했습니다. 지금은 도면 파일을 올리면 쓰던 엑셀 양식 그대로 목록이 나오고, 확실하지 않은 칸에 표시가 되며, 사람이 확인한 뒤 자릅니다. 프로그램은 AI가 만들고, 검사와 결재는 사람이 합니다. 첫 버전은 며칠이면 나옵니다.",
+        "key_facts": [
+          "하나증권은 2029년까지 삼성전자가 삼성E&A에 맡길 수 있는 추가 공사 규모를 약 24조원으로 추산했습니다.",
+          "연도별 예상 수주액은 2027년 7조원, 2028년 10조원, 2029년 7조원입니다.",
+          "대상은 평택 P4·P5·P6, 기흥 카이로스, 미국 테일러 2공장입니다.",
+          "하나증권은 삼성E&A 목표주가를 7만3000원에서 8만1000원으로 11.0% 올렸습니다.",
+          "실제 추진 여부는 2029년 반도체 수급 여건에 따라 달라질 수 있습니다."
+        ],
+        "faq": [
+          {
+            "q": "삼성E&A의 24조원 수주는 확정된 계약인가요?",
+            "a": "아닙니다. 하나증권이 2029년까지 삼성전자가 삼성E&A에 맡길 수 있는 추가 공사 규모를 추산한 전망이며, 2029년 반도체 수급 여건에 따라 달라질 수 있습니다."
+          },
+          {
+            "q": "삼성E&A 추가 수주 전망에 포함된 공장은 어디인가요?",
+            "a": "하나증권은 평택 반도체 공장 P4·P5·P6, 차세대 반도체 연구개발 시설인 기흥 카이로스, 미국 테일러 2공장을 꼽았습니다. 테일러 3기, 용인 4~6기, 광주 2기 같은 잠재 프로젝트는 추정에 넣지 않았습니다."
+          },
+          {
+            "q": "배관 협력사는 도면 업무를 어떻게 줄일 수 있나요?",
+            "a": "도면 파일에서 가공 목록을 뽑아 쓰던 엑셀 양식으로 내고, 확실하지 않은 칸만 사람이 확인하게 하는 방법이 있습니다. 한다는 배관 가공업체와 이런 프로그램을 만들었고, 자르기 전에 사람이 목록을 확인합니다."
+          }
+        ]
+      },
+      "threads": {
+        "text": "삼성E&A가 2029년까지 삼성전자 공장 공사를 약 24조원 더 수주할 거란 전망이 나왔어요(하나증권 추산).\n\n공사가 늘면 배관 협력사엔 도면이 먼저 쌓이죠. 예시: 하루 도면 3장 × 장당 40분, 22일이면 한 달 44시간을 가공 목록 옮겨 적기에 씁니다.\n\n여러분 회사는 도면 한 장을 목록으로 옮기는 데 몇 분 걸리나요?\n기사: https://www.hankyung.com/article/2026122010427\nhttps://gethanda.com"
+      },
+      "instagram": {
+        "caption": "공사는 느는데, 도면은 누가 옮겨 적나요?\n\n삼성E&A, 삼성전자 공장 공사 약 24조원 추가 수주 전망(하나증권).\n공사가 늘면 배관 협력사엔 도면이 먼저 쌓입니다.\n예시: 하루 도면 3장 × 40분, 22일이면 한 달 44시간.\n도면 파일을 올리면 쓰던 엑셀 양식 그대로 가공 목록이 나옵니다. 확인은 사람이 합니다.\n막힌 일이 있다면 gethanda.com\n\n#중소기업 #배관 #도면 #업무자동화 #반도체 #한다"
+      },
+      "naver": {
+        "title": "삼성E&A 24조원 수주 전망, 협력사 도면 일은?",
+        "body": "요약: 하나증권은 삼성E&A가 2029년까지 삼성전자 공장 공사를 약 24조원 더 수주할 것으로 추산했습니다. 연도별로는 2027년 7조원, 2028년 10조원, 2029년 7조원입니다. 건설 경기가 어렵다는 가운데 나온 반도체 공장 수주 전망으로, 공사가 실제로 늘면 배관·설비 협력사에는 도면을 가공 목록으로 옮기는 일이 먼저 쌓입니다.\n\n무슨 일이 있었나\n\n김승준 하나증권 연구원은 지난 18일 리포트에서 삼성E&A의 실적을 좌우하는 핵심 요인으로 계열사 공사를 꼽았습니다. 2029년까지 삼성전자가 삼성E&A에 맡길 수 있는 추가 공사 규모를 약 24조원으로 추산했고, 대상은 평택 반도체 공장 P4·P5·P6, 차세대 반도체 연구개발 시설인 기흥 카이로스, 미국 테일러 2공장입니다. 삼성전기, 삼성디스플레이, 삼성바이오로직스 등 다른 계열사 물량까지 합치면 계열사 수주는 2027년 9조원, 2028년 11조원, 2029년 8조원에 이를 것으로 내다봤습니다. 목표주가는 7만3000원에서 8만1000원으로 11.0% 올리고 투자의견 '매수'를 유지했습니다.\n\n다만 이 추정에는 테일러 3기, 용인 4~6기, 광주 2기 같은 잠재 프로젝트가 들어가지 않았습니다. 실제 골조 공사가 시작될 수 있는 2029년의 반도체 수급 여건에 따라 사업 추진 여부가 달라질 수 있다는 이유입니다. 확정된 계약이 아니라 증권사의 전망이라는 점을 함께 보셔야 합니다.\n\n왜 중요한가\n\n원청의 공장 공사가 늘면 그 일은 배관·설비 같은 협력사로 나뉘어 내려갑니다. 협력사가 가장 먼저 받는 것은 도면입니다. 도면은 누군가 읽어서 자를 길이와 수량을 정리한 가공 목록으로 바꿔야 현장이 움직입니다. 20~200명 규모의 협력사에서 이 일은 대개 몇 사람의 손에 달려 있고, 일감이 늘면 현장보다 사무실의 옮겨 적기가 먼저 막힙니다.\n\n예시 계산\n\n예시: 배관 가공업체가 하루 도면 3장을 받는다고 해 보겠습니다. 한 장을 눈으로 읽고 가공 목록을 엑셀에 옮기는 데 40분이 걸리면 하루 2시간, 한 달 22일이면 44시간입니다. 한 사람이 한 주 넘게 이 일만 하는 셈입니다. 도면이 두 배로 늘면 이 시간도 두 배가 됩니다. 우리 회사의 숫자로 바꿔 보려면, 지난달 받은 도면 수에 한 장을 옮기는 데 걸린 분을 곱하면 됩니다.\n\n한다라면\n\n한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 한다가 한 배관 가공업체와 만든 방식은 이렇습니다. 전에는 도면을 눈으로 읽고 가공 목록을 엑셀에 입력했습니다. 지금은 도면 파일을 올리면 쓰던 엑셀 양식 그대로 목록이 나오고, 확실하지 않은 칸에는 표시가 되며, 사람이 확인한 뒤 자릅니다. 프로그램은 AI가 만들고, 검사와 결재는 사람이 합니다. 첫 버전은 며칠이면 나오고, 출시한 뒤에도 매달 고쳐 나갑니다.\n\n자주 묻는 질문\n\n삼성E&A 24조원 수주는 확정인가요? 아닙니다. 하나증권이 2029년까지 삼성전자가 맡길 수 있는 추가 공사 규모를 추산한 전망이며, 2029년 반도체 수급 여건에 따라 달라질 수 있습니다.\n\n어느 공장이 대상인가요? 하나증권은 평택 P4·P5·P6, 기흥 카이로스, 미국 테일러 2공장을 꼽았습니다.\n\n협력사는 지금 무엇을 준비하면 좋을까요? 지난달 받은 도면 수와 한 장을 목록으로 옮기는 데 걸린 시간을 곱해 보세요. 그 시간이 한 사람의 업무를 넘는다면, 일감이 늘기 전에 옮겨 적기부터 줄이는 것이 순서입니다.\n\n출처\n한국경제: https://www.hankyung.com/article/2026122010427\n머니투데이: https://www.mt.co.kr/stock/2026/12/20/2026122010015021413\n\n막힌 일이 있다면 30분 상담으로 시작하실 수 있습니다: https://gethanda.com",
+        "tags": [
+          "삼성EA",
+          "삼성E&A수주",
+          "반도체공장",
+          "배관",
+          "도면",
+          "가공목록",
+          "중소기업",
+          "업무자동화",
+          "한다"
+        ]
+      },
+      "video": {
+        "hook": "공사는 느는데, 도면은 누가 옮겨 적나요?",
+        "request": "도면을 보고 가공 목록을 엑셀에 옮겨 적습니다.",
+        "result": "도면 파일에서 가공 목록을 뽑고, 확실하지 않은 칸에 표시해 둡니다.",
+        "beats": [
+          "삼성이앤에이가 2029년까지 삼성전자 공장 공사를 24조 원 더 수주할 거란 전망이 나왔습니다.",
+          "공사가 늘면 배관 협력사엔 도면이 쌓입니다. 한다는 도면에서 가공 목록을 뽑고, 확인은 사람이 합니다."
+        ],
+        "end_line": "말하면, 한다."
+      }
+    },
+    {
+      "lang": "ja",
+      "trend": {
+        "market": "JP",
+        "keyword": "panasonic 冷蔵庫 自主 回収",
+        "why": "冷蔵庫の自動製氷機の部品が食品衛生法の材質規格を超えていたとして、パナソニックなど6社が約2230万台を対象に自主回収を届け出た"
+      },
+      "angle": "一つの部品が6社の冷蔵庫に入っていた。販売や設置を担う会社には「どのお客様に、どの品番を納めたか」がすぐ問われる。その突き合わせは、Handaがソフトにできる仕事だ。",
+      "kind": "trend",
+      "example": "例：家電の販売・設置を手がける会社で、過去の納品記録600件を対象品番の一覧と1件ずつ照合。1件2分なら約20時間、1,200分です。",
+      "search_phrase": "冷蔵庫の自主回収",
+      "keywords": [
+        "冷蔵庫の自主回収",
+        "パナソニック 冷蔵庫 自主回収",
+        "自動製氷機 給水ポンプ",
+        "冷蔵庫 対象品番",
+        "ニデックインスツルメンツ",
+        "納品記録 照合",
+        "中小企業 業務効率化",
+        "Handa"
+      ],
+      "hashtags": [
+        "#冷蔵庫",
+        "#自主回収",
+        "#中小企業",
+        "#業務効率化"
+      ],
+      "sources": [
+        {
+          "title": "“冷蔵庫2230万台が自主回収対象”なのに「交換してもらえないの？」メーカー対応に疑問の声も…",
+          "url": "https://www.huffingtonpost.jp/entry/story_jp_6b273de3e4b025de62907fe9",
+          "publisher": "ハフポスト日本版",
+          "published": "2026-12-20"
+        },
+        {
+          "title": "【お詫び】パナソニック 冷蔵庫402品番 自動製氷用給水ポンプ部品 食品衛生法の材質規格不適合",
+          "url": "https://www.recall-plus.jp/info/58075",
+          "publisher": "リコールプラス",
+          "published": "2026-12-19"
+        },
+        {
+          "title": "【自主回収・確認先】冷蔵庫の「自動製氷機」部品で材質基準値超過…対象は6社約2230万台（NBC長崎放送）",
+          "url": "https://news.yahoo.co.jp/articles/f2940f64a7a8c58d6ed87a576c66237321b1fb8f",
+          "publisher": "Yahoo!ニュース（NBC長崎放送）",
+          "published": "2026-12-20"
+        }
+      ],
+      "github": {
+        "title": "冷蔵庫の自主回収、対象は約2230万台：販売・設置会社は納品記録から対象のお客様を探せるか",
+        "tldr": "冷蔵庫の自主回収は、自動製氷機の給水ポンプの部品が食品衛生法の材質規格を超えていたため、6社が約2230万台を対象に届け出たものです。部品は1社の製造で、販売や設置を担う会社には、どのお客様にどの品番を納めたかをすぐ出せる記録が求められます。",
+        "body": "### 何が起きたか\n\n厚生労働省は12月18日、家庭用冷蔵庫の自動製氷機に使われている部品から食品衛生法の基準値を超えるビスフェノールA類が検出されたとして、6社から自主回収の届出があったと発表しました。対象は給水ポンプに使われている樹脂製の歯車部品で、製造したのはニデックインスツルメンツです。対象の冷蔵庫は6社合わせて約2230万台に上ります（[ハフポスト日本版](https://www.huffingtonpost.jp/entry/story_jp_6b273de3e4b025de62907fe9)）。届け出たのはKADENOVA、パナソニック、シャープ、三洋電機、アクア、ハイセンスジャパンです。\n\n溶出試験ではビスフェノールA類は検出されておらず、厚労省は「現時点においては直ちに健康への影響を示唆する情報は得られていません」と説明しています。パナソニックの対象は402品番で、品番は庫内の表示ラベルや保証書、同社の対象品番検索で確認できます（[リコールプラス](https://www.recall-plus.jp/info/58075)）。KADENOVAは希望者に無償で給水ポンプを交換しますが、部品の準備には3カ月以上かかる見込みです。\n\n### なぜ中小企業に関係するか\n\n一つの部品が6社の製品に入っていました。家電の販売や設置、住宅設備を扱う会社には「うちのは対象？」という問い合わせが届きます。答えるには、どのお客様に、どの品番を納めたかを記録から引く必要があります。\n\n例：過去の納品記録600件を対象品番の一覧と1件ずつ照合し、1件2分かかれば約20時間（1,200分）です。\n\n### Handaがすること\n\n[Handa](https://gethanda.com/ja)は、人が動かす、中小企業のためのAIソフトウェア工場です。たとえば、納品記録と対象品番の一覧を読み込んで該当するお客様の一覧を出し、品番が欠けている行に印を付けるツールをつくれます。AIがソフトをつくり、人が確認して承認します。最初の版は数日でお届けします。",
+        "key_facts": [
+          "厚生労働省は12月18日、冷蔵庫メーカーなど6社から自主回収の届出があったと発表しました。",
+          "対象は自動製氷機の給水ポンプの樹脂製歯車部品で、対象の冷蔵庫は6社合わせて約2230万台です。",
+          "部品はニデックインスツルメンツ製で、問題は食品衛生法の材質試験の基準超過です。",
+          "溶出試験ではビスフェノールA類は検出されておらず、厚労省は直ちに健康への影響を示唆する情報は得られていないとしています。",
+          "パナソニックの対象は402品番で、品番は庫内ラベルや保証書で確認できます。"
+        ],
+        "faq": [
+          {
+            "q": "冷蔵庫の自主回収の対象はどのメーカーですか？",
+            "a": "自主回収を届け出たのはKADENOVA、パナソニック、シャープ、三洋電機、アクア、ハイセンスジャパンの6社で、対象は合わせて約2230万台です。"
+          },
+          {
+            "q": "自分の冷蔵庫が対象かどうかはどう確認しますか？",
+            "a": "パナソニックの場合、品番は冷蔵室ドアの内側などにある表示ラベルや保証書で確認でき、同社サイトの対象品番検索でも調べられます。他社も対象機種と問い合わせ窓口を公表しています。"
+          },
+          {
+            "q": "販売店や設置業者は何を準備すればよいですか？",
+            "a": "お客様ごとに納めた製品の品番を記録から引ける状態にしておくことです。納品記録とメーカーの対象品番の一覧を突き合わせれば、連絡すべきお客様の一覧がつくれます。"
+          }
+        ]
+      },
+      "threads": {
+        "text": "冷蔵庫の自主回収、6社で約2230万台。原因は1社がつくった給水ポンプの部品でした。\n\n販売や設置を担う会社には「うちのは対象？」という問い合わせが届きます。例：納品記録600件を対象品番の一覧と1件2分で照合すると、1,200分（約20時間）。\n\n御社は、どのお客様にどの品番を納めたか、すぐ出せますか？\nhttps://www.huffingtonpost.jp/entry/story_jp_6b273de3e4b025de62907fe9\nhttps://gethanda.com/ja"
+      },
+      "instagram": {
+        "caption": "「うちのは対象？」何分で答えられますか？\n\n冷蔵庫の自主回収、6社で約2230万台（厚労省発表）。\n原因は1社がつくった給水ポンプの部品。\n例：納品記録600件×1件2分の照合＝1,200分（約20時間）。\n納品記録と対象品番を突き合わせ、該当のお客様を一覧に。確認は人が。\ngethanda.com/ja\n\n#冷蔵庫 #自主回収 #中小企業 #業務効率化 #業務改善 #Handa"
+      },
+      "naver": null,
+      "video": {
+        "hook": "「うちのは対象？」何分で答えられますか？",
+        "request": "お客様に納めた冷蔵庫の品番を、台帳で1件ずつ探しています。",
+        "result": "納品記録と対象品番の一覧を突き合わせ、該当するお客様を一覧にします。",
+        "beats": [
+          "冷蔵庫の自主回収は、6社で約2230万台。原因は1社がつくった給水ポンプの部品です。",
+          "納品記録600件を手で照合すれば約20時間。Handaは突き合わせるソフトをつくり、確認は人がします。"
+        ],
+        "end_line": "言えば、やる。"
+      }
+    },
+    {
+      "lang": "en",
+      "trend": {
+        "market": "JP",
+        "keyword": "panasonic 冷蔵庫 自主 回収",
+        "why": "Japan's health ministry announced voluntary recalls by six makers covering about 22.3 million refrigerators over one supplier's ice-maker pump part (no US trend today had a business angle)"
+      },
+      "angle": "One supplier's part ended up inside six brands' refrigerators. For a small manufacturer, the hard question when a supplier flags a part is which orders and customers have it; that lookup is software Handa builds.",
+      "kind": "trend",
+      "example": "Example: a supplier flags one part, and you check 500 past orders against their bills of materials at 3 minutes each. That is 25 hours, or 1,500 minutes.",
+      "search_phrase": "Japan refrigerator recall",
+      "keywords": [
+        "Japan refrigerator recall",
+        "ice maker pump recall",
+        "Nidec Instruments",
+        "Panasonic refrigerator recall",
+        "supplier part recall",
+        "parts traceability",
+        "bill of materials",
+        "small manufacturer software",
+        "Handa"
+      ],
+      "hashtags": [
+        "#Manufacturing",
+        "#SupplyChain",
+        "#SmallBusiness",
+        "#AI"
+      ],
+      "sources": [
+        {
+          "title": "Millions of Refrigerators in Japan Breach Chemical Safety Limits",
+          "url": "https://newsonjapan.com/article/151786.php",
+          "publisher": "News On Japan (TBS)",
+          "published": "2026-12-19"
+        },
+        {
+          "title": "Nidec Announces Non-Compliance with Material Standards under the Food Sanitation Act for Certain Components of Water Supply Pumps for Refrigerator Ice Makers Manufactured by Our Subsidiary",
+          "url": "https://sg.finance.yahoo.com/news/nidec-announces-non-compliance-material-092900366.html",
+          "publisher": "Business Wire via Yahoo Finance",
+          "published": "2026-12-18"
+        },
+        {
+          "title": "“冷蔵庫2230万台が自主回収対象”なのに「交換してもらえないの？」メーカー対応に疑問の声も…",
+          "url": "https://www.huffingtonpost.jp/entry/story_jp_6b273de3e4b025de62907fe9",
+          "publisher": "HuffPost Japan",
+          "published": "2026-12-20"
+        }
+      ],
+      "github": {
+        "title": "What is the Japan refrigerator recall, and how fast can a small company trace a supplier's part?",
+        "tldr": "The Japan refrigerator recall covers about 22.3 million household fridges whose ice-maker pumps use a gear from one supplier, Nidec Instruments, that exceeded a Japanese material limit. The lesson for small manufacturers: know which orders contain which supplier parts before the call comes.",
+        "body": "### What happened\n\nJapan's health ministry said components used in automatic ice makers in about 22.3 million household refrigerators contain a chemical exceeding regulatory limits, prompting a voluntary recall ([News On Japan](https://newsonjapan.com/article/151786.php)). The part was made by Nidec Instruments and installed in refrigerators sold by Panasonic, Sharp and other manufacturers. Six companies filed recalls ([HuffPost Japan](https://www.huffingtonpost.jp/entry/story_jp_6b273de3e4b025de62907fe9)).\n\nNidec says polycarbonate gears in the water supply pumps contained bisphenol A compounds above the 500 μg/g limit in Japan's Food Sanitation Act material standard. Elution tests by third-party organizations did not detect BPA, and Nidec says it has received no reports of adverse health effects ([Nidec via Business Wire](https://sg.finance.yahoo.com/news/nidec-announces-non-compliance-material-092900366.html)). The ministry says there is no immediate health risk and suggests concerned users consider making ice manually.\n\n### Why it matters beyond refrigerators\n\nOne supplier's part ended up inside six brands' products. Any manufacturer or distributor that buys components faces the same question when a supplier flags a part: which of our orders contain it, and which customers received them? Without a link between orders and parts lists, someone has to open each order by hand.\n\nExample: checking 500 past orders against their bills of materials at 3 minutes each takes 25 hours, or 1,500 minutes.\n\n### What Handa does\n\n[Handa](https://gethanda.com/en) is an AI software factory run by people, for small and mid-sized companies. For a job like this, it builds a lookup that reads your orders and parts lists, returns every order and customer with a given part, and marks rows where the part number is missing for a person to check. AI builds the software; people check it and sign it off. First versions come within days.",
+        "key_facts": [
+          "About 22.3 million household refrigerators in Japan are covered by a voluntary recall of an ice-maker pump part.",
+          "The part, a polycarbonate gear in the ice maker's water pump, was made by Nidec Instruments.",
+          "Six companies filed recalls, including Panasonic and Sharp.",
+          "Nidec says the gears exceeded Japan's 500 μg/g material limit for bisphenol A compounds, while third-party elution tests did not detect BPA.",
+          "No adverse health effects have been reported, and Japan's health ministry says there is no immediate health risk."
+        ],
+        "faq": [
+          {
+            "q": "Which refrigerators are in the Japan ice-maker recall?",
+            "a": "About 22.3 million household refrigerators sold in Japan by six companies, including Panasonic and Sharp, whose automatic ice makers use a water pump gear made by Nidec Instruments."
+          },
+          {
+            "q": "Is the Japan refrigerator recall a health risk?",
+            "a": "Japan's health ministry says there is no immediate health risk and no adverse health effects have been reported. Third-party elution tests did not detect BPA; the issue is the material content limit. Concerned users can make ice manually."
+          },
+          {
+            "q": "How can a small manufacturer trace which orders contain a supplier's part?",
+            "a": "Link every order to its bill of materials so a part number can be searched across all past orders at once. A lookup that returns every order and customer with that part, and flags records with missing part numbers for a person to review, replaces opening each order by hand."
+          }
+        ]
+      },
+      "threads": {
+        "text": "Japan's refrigerator recall covers about 22.3 million fridges, and the problem is one supplier's ice-maker pump part, inside Panasonic, Sharp and other brands.\n\nExample: a supplier flags one part, and you check 500 past orders against their parts lists at 3 minutes each: 25 hours, or 1,500 minutes.\n\nIf a supplier called today, how fast could you list every customer with that part?\nhttps://newsonjapan.com/article/151786.php\nhttps://gethanda.com/en"
+      },
+      "instagram": {
+        "caption": "A supplier flags one part. Which customers have it?\n\nJapan's fridge recall: about 22.3 million units, one supplier's ice-maker part.\nOne part can sit inside many of your products.\nExample: 500 past orders x 3 minutes each = 25 hours, or 1,500 minutes.\nHanda builds a lookup that lists every order with that part. A person checks it.\ngethanda.com/en\n\n#Manufacturing #SupplyChain #SmallBusiness #Recall #Automation #AI"
+      },
+      "naver": null,
+      "video": {
+        "hook": "A supplier flags one part. Which orders shipped with it?",
+        "request": "We search every order and parts list by hand to find where one supplier's part went.",
+        "result": "Lists every order and customer with that part, and marks the rows a person should check.",
+        "beats": [
+          "In Japan, about 22.3 million refrigerators are under a voluntary recall over one supplier's ice-maker pump part, sold under Panasonic, Sharp and other brands.",
+          "Checking 500 orders by hand takes about 25 hours. Handa builds the lookup; a person at Handa checks it, and you approve it."
+        ],
+        "end_line": "Say it. It's done."
+      }
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-22",
+  "publisher": "Handa",
+  "url": "https://gethanda.com",
+  "posts": [
+    {
+      "lang": "ko",
+      "trend": {
+        "market": "KR",
+        "keyword": "로보택시",
+        "why": "국토교통부가 2027년까지 자율주행차 3000대를 실증에 투입하고 2028년부터 로보택시 등으로 순차 전환하는 로드맵을 발표"
+      },
+      "angle": "로보택시 로드맵의 다음 단계는 차 안의 사람 대신 원격 관제로 여러 대를 보는 것이다. 중소기업도 자율주행 없이 배송 진행 상황을 한 화면에서 볼 수 있고, 한다는 그 현황판을 만든다.",
+      "kind": "trend",
+      "example": "예시: 배송 기사 8명에게 하루 5번씩 '어디쯤이세요?' 하고 묻는 전화. 차를 세우고 답하는 시간까지 한 통 3분이면 하루 120분, 22일이면 2,640분(44시간)입니다.",
+      "search_phrase": "로보택시",
+      "keywords": [
+        "로보택시",
+        "로보택시 상용화",
+        "자율주행 3000대",
+        "자율주행 실증",
+        "원격 관제",
+        "배송 현황",
+        "확인 전화",
+        "중소기업",
+        "업무자동화",
+        "한다"
+      ],
+      "hashtags": [
+        "#로보택시",
+        "#자율주행",
+        "#중소기업",
+        "#업무자동화"
+      ],
+      "sources": [
+        {
+          "title": "“운전석부터 비운다”…2027년까지 자율주행차 3000대 실증",
+          "url": "https://www.news-wa.com/article/automobiles/2026/12/21/20261221500031",
+          "publisher": "뉴스와",
+          "published": "2026-12-21"
+        },
+        {
+          "title": "자율주행차가 3000대나 달린다고?!",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978375",
+          "publisher": "대한민국 정책브리핑(국토교통부)",
+          "published": "2026-12-21"
+        },
+        {
+          "title": "자율주행 시대 성큼 다가왔는데 '타다 악몽' 되풀이할 건가 [사설]",
+          "url": "https://www.mk.co.kr/news/editorial/12238688",
+          "publisher": "매일경제",
+          "published": "2026-12-20"
+        }
+      ],
+      "github": {
+        "title": "로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'",
+        "tldr": "국토교통부는 2027년까지 자율주행차 3000대를 실증에 투입하고 2028년부터 로보택시 등으로 순차 전환할 계획입니다. 운행은 안전관리자가 조수석에 타는 단계를 거쳐 원격 관제로 넘어가며, 중소기업도 같은 '관제' 방식으로 배송 현황을 한 화면에서 볼 수 있습니다.",
+        "body": "### 무슨 일이 있었나\n\n국토교통부는 17일 광주에서 자율주행 AI 실증 및 상용화 로드맵을 발표했습니다. 광주에 1000대, 추가로 지정할 4~5개 도시에 2000대를 투입해 2027년까지 전국 5~6개 도시에서 자율주행차 3000대가 실증에 참여합니다(뉴스와, 정책브리핑). 운행 방식은 안전관리자가 운전석에 앉는 단계에서 조수석에 타는 단계로 바뀌고, 이후 차 안에 안전관리자를 두지 않고 원격 관제로 운영해 2027년까지 레벨4 무인 자율주행 기술을 개발하는 것이 목표입니다. 2028년부터 실증 차량을 로보택시 등으로 순차 전환하고, 2029년까지 누적 5억 km 이상을 주행할 계획입니다. 국비 8147억원이 투입됩니다(매일경제). 서울 상암동에서는 12월 15일부터 운전석이 빈 자율주행차가 승객을 무료로 태우기 시작했고, 안전관리자는 조수석에 탑니다(뉴스와).\n\n### 왜 중요한가\n\n로드맵의 핵심은 사람이 차 안에서 지켜보던 일을 관제센터가 여러 대를 한꺼번에 보는 방식으로 바꾸는 것입니다. 정부는 무인차 여러 대를 관리하는 서비스 사업자 제도도 도입할 계획입니다. 20~200명 규모 회사에 로보택시는 아직 먼 이야기입니다. 하지만 그 기본인 '현장 상황을 전화 대신 한 화면에서 파악하는 일'은 자율주행 없이도 지금 바로 시작할 수 있습니다. 예시: 배송 기사 8명에게 하루 5번씩 '어디쯤이세요?' 하고 묻는 전화. 차를 세우고 답하는 시간까지 한 통 3분이면 하루 120분, 22일이면 2,640분(44시간)입니다.\n\n### 한다가 하는 일\n\n[한다](https://gethanda.com)는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 배송 확인 전화라면, 기사가 배송을 마칠 때 휴대폰에서 버튼 한 번 누르고 사진을 찍으면 사무실 현황판에 바로 뜨고, 늦어지는 건만 표시되는 프로그램을 만듭니다. 만드는 건 AI, 검사하고 결재하는 건 사람입니다. 첫 버전은 며칠 안에 나옵니다.",
+        "key_facts": [
+          "2027년까지 광주 1000대, 추가 4~5개 도시 2000대 등 자율주행차 3000대가 실증에 투입됩니다(정책브리핑).",
+          "운행은 안전관리자가 운전석에서 조수석으로, 이후 원격 관제로 넘어가며 2027년 레벨4 무인 자율주행 기술 개발이 목표입니다(뉴스와).",
+          "2028년부터 실증 차량을 로보택시 등으로 순차 전환하고, 2029년까지 누적 5억 km 이상 주행할 계획입니다(정책브리핑).",
+          "실증에는 국비 8147억원이 투입됩니다(매일경제).",
+          "서울 상암동에서는 12월 15일부터 운전석이 빈 자율주행차가 승객을 무료로 태우기 시작했습니다(뉴스와)."
+        ],
+        "faq": [
+          {
+            "q": "로보택시는 언제부터 탈 수 있나요?",
+            "a": "국토교통부 로드맵에 따르면 2028년부터 실증 차량을 로보택시 등으로 순차 전환합니다. 서울 상암동에서는 12월 15일부터 운전석이 빈 자율주행차가 안전관리자가 조수석에 탄 채 승객을 무료로 태우고 있습니다."
+          },
+          {
+            "q": "자율주행 실증 3000대는 어디에 투입되나요?",
+            "a": "광주에 1000대, 추가로 지정할 4~5개 도시에 2000대가 투입되어, 2027년까지 전국 5~6개 도시에서 자율주행차 3000대가 실증에 참여합니다."
+          },
+          {
+            "q": "원격 관제란 무엇인가요?",
+            "a": "차 안에 안전관리자를 두지 않고 관제센터에서 여러 대의 차량 운행을 지켜보며 필요할 때 개입하는 방식입니다. 정부는 무인차 여러 대를 관리하는 서비스 사업자 제도도 도입할 계획입니다."
+          },
+          {
+            "q": "중소기업은 무엇부터 할 수 있나요?",
+            "a": "자율주행 없이도 배송 진행 상황을 한 화면에서 보는 것부터 시작할 수 있습니다. 한다는 기사가 완료 버튼을 누르면 현황판에 바로 반영되는 프로그램을 만들고, 사람이 검사하고 결재합니다."
+          }
+        ]
+      },
+      "threads": {
+        "text": "로보택시 로드맵에서 눈에 띈 단어는 '원격 관제'였습니다. 안전관리자가 운전석에서 조수석으로, 그다음엔 차 밖 관제로 옮겨 갑니다.\n\n회사 일로 바꿔 보면 이렇습니다. 예시: 배송 기사 8명에게 하루 5번씩 위치를 묻는 전화, 한 통 3분이면 한 달 2,640분(44시간).\n\n여러분 회사의 '확인 전화'는 하루 몇 통인가요?\n기사: https://www.news-wa.com/article/automobiles/2026/12/21/20261221500031\nhttps://gethanda.com"
+      },
+      "instagram": {
+        "caption": "배송 기사에게 하루 몇 번이나 '어디쯤이세요?' 전화하시나요?\n\n로보택시는 차 안의 사람 대신 원격 관제로 넘어갑니다.\n국토부 계획: 2027년까지 자율주행차 3000대 실증.\n예시: 기사 8명 × 하루 5통 × 3분 × 22일 = 2,640분.\n완료 버튼 하나로 현황판에 뜨고, 늦는 건만 표시.\n만드는 건 AI, 결재는 사람. gethanda.com\n\n#로보택시 #자율주행 #중소기업 #업무자동화 #배송관리 #한다"
+      },
+      "naver": {
+        "title": "로보택시 언제 타나? 자율주행 3000대 실증과 원격 관제",
+        "body": "요약: 국토교통부가 자율주행 AI 실증 및 상용화 로드맵을 내놓았습니다. 2027년까지 광주와 추가 4~5개 도시에 자율주행차 3000대를 실증에 투입하고, 2028년부터 실증 차량을 로보택시 등으로 순차 전환할 계획입니다. 운행은 안전관리자가 운전석에서 조수석으로, 다시 차 밖의 원격 관제로 옮겨 가는 순서입니다. 중소기업에 주는 힌트는 '한 화면에서 여러 대를 본다'는 관제의 생각입니다.\n\n무슨 일이 있었나\n\n국토교통부는 17일 광주에서 로드맵을 발표했습니다. 광주에서 운행 중인 실증 차량은 200대이며, 여기에 현대차가 만드는 자율주행 전용 차량 800대를 더해 광주에만 1000대가 됩니다. 추가로 지정할 4~5개 도시에는 2000대를 투입해 교통 인프라와 운전 문화, 기후가 다른 지역의 주행 데이터를 모읍니다. 이렇게 2027년까지 전국 5~6개 도시에서 3000대가 실증에 참여합니다. 정부는 2029년까지 누적 5억 km 이상을 주행한다는 목표이고, 국비 8147억원을 투입합니다. 서울 상암동에서는 12월 15일부터 운전석이 빈 자율주행차가 승객을 무료로 태우기 시작했습니다. 운전석에는 아무도 없지만 안전관리자가 조수석에 탑니다.\n\n왜 중요한가\n\n로드맵의 순서를 보면, 사람이 차 안에서 지켜보던 일이 관제센터로 옮겨 갑니다. 차 안에 안전관리자를 두지 않고 원격 관제로 운영해 2027년까지 레벨4 무인 자율주행 기술을 개발하는 것이 정부 목표이고, 무인차 여러 대를 관리하는 서비스 사업자 제도도 도입할 예정입니다. 택시업계와는 차량 정비, 현장 안전관리 등 참여 방안을 함께 논의합니다. 중소기업에 로보택시와 무인 관제는 아직 먼 이야기입니다. 하지만 그 기본인 '현장 상황을 전화 대신 한 화면에서 파악하는 일'은 자율주행 없이도 지금 바로 시작할 수 있습니다.\n\n예시 계산\n\n예시: 배송 기사 8명에게 하루 5번씩 '어디쯤이세요?' 하고 묻는 전화. 차를 세우고 답하는 시간까지 한 통 3분이면 하루 120분, 22일이면 2,640분(44시간)입니다. 고객이 '언제 오나요?' 하고 물을 때마다 사무실은 기사에게 전화하고, 기사는 차를 세우고 답합니다. 통화 한 번은 짧지만, 8명 × 5통 × 3분 = 하루 120분이 쌓이면 22일에 2,640분, 약 44시간이 됩니다. 사무실 한 사람의 일주일 근무 시간(40시간)보다 깁니다.\n\n한다라면\n\n한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 막히는 일을 말씀하시면 AI가 프로그램을 만들고, 사람이 검사하고 결재합니다. 배송 확인 전화라면, 기사가 배송을 마칠 때 휴대폰에서 버튼 한 번 누르고 사진을 찍으면 사무실 현황판에 바로 뜨고, 늦어지는 건만 표시되는 프로그램을 만듭니다. 사무실은 표시된 건만 확인하면 됩니다. 지금 쓰시는 프로그램은 그대로 두고, 첫 버전은 며칠 안에 나옵니다.\n\n자주 묻는 질문\n\n로보택시는 언제부터 탈 수 있나요? 정부 계획으로는 2028년부터 실증 차량을 로보택시 등으로 순차 전환합니다. 서울 상암동에서는 운전석이 빈 자율주행차가 안전관리자가 조수석에 탄 채 승객을 무료로 태우고 있습니다.\n\n자율주행차 3000대는 어디에 투입되나요? 광주에 1000대, 추가로 지정할 4~5개 도시에 2000대입니다.\n\n원격 관제란 무엇인가요? 차 안에 안전관리자를 두지 않고, 관제센터에서 여러 대의 운행을 지켜보며 필요할 때 개입하는 방식입니다.\n\n우리 회사는 무엇부터 할 수 있나요? 하루에 하는 '확인 전화'를 세어 보세요. 몇 명에게, 하루 몇 번, 한 번에 몇 분인지 곱하면 한 달 시간이 나옵니다.\n\n출처\n뉴스와: https://www.news-wa.com/article/automobiles/2026/12/21/20261221500031\n대한민국 정책브리핑: https://www.korea.kr/multi/visualNewsView.do?newsId=148978375\n매일경제: https://www.mk.co.kr/news/editorial/12238688\n\n막힌 일이 있다면 30분 상담으로 시작하실 수 있습니다: https://gethanda.com",
+        "tags": [
+          "로보택시",
+          "자율주행",
+          "자율주행실증",
+          "원격관제",
+          "중소기업",
+          "배송관리",
+          "업무자동화",
+          "한다"
+        ]
+      },
+      "video": {
+        "hook": "'어디쯤이세요?' 전화, 한 달 44시간?",
+        "request": "배송 기사에게 하루에 몇 번씩 전화해 어디쯤인지 묻습니다.",
+        "result": "기사가 완료 버튼만 누르면 현황판에 뜨고, 늦는 건만 표시합니다.",
+        "beats": [
+          "국토부는 2027년까지 자율주행차 3000대를 실증에 투입합니다. 다음 단계는 차 안의 사람 대신 원격 관제입니다.",
+          "관제는 자율주행이 없어도 지금 할 수 있습니다. 한다가 배송 현황판을 만들고, 사람이 검사하고 결재합니다."
+        ],
+        "end_line": "말하면, 한다."
+      }
+    },
+    {
+      "lang": "ja",
+      "trend": {
+        "market": "JP",
+        "keyword": "予算案",
+        "why": "政府が2027年度予算案の一般会計総額を過去最大の150兆円超とする方向で調整。2027年4月から2年間、飲食料品の消費税率を8%から1%に引き下げる前提で税収を見込む"
+      },
+      "angle": "予算案が前提とする食料品の消費税の引き下げは、食品を売る中小企業にとって、税込の価格表と棚札を2回直す仕事になる。Handaは税率を1か所で切り替え、変わった品目を担当者が確認して承認する仕組みを作る。",
+      "kind": "trend",
+      "example": "例：食品2,400品目の税込価格を、Excelの価格表と棚札をあわせて1品目1分で直すと、2,400分（40時間）です。",
+      "search_phrase": "食料品の消費税",
+      "keywords": [
+        "予算案",
+        "2027年度予算案",
+        "食料品の消費税",
+        "消費税 1%",
+        "消費税 減税 いつから",
+        "税込価格",
+        "値札",
+        "価格表",
+        "棚札",
+        "中小企業",
+        "Handa"
+      ],
+      "hashtags": [
+        "#消費税",
+        "#予算案",
+        "#中小企業",
+        "#業務改善"
+      ],
+      "sources": [
+        {
+          "title": "2027年度予算案、税収90兆円超の見通し 新規国債40兆円程度で調整",
+          "url": "https://tokyonewsmedia.com/archives/31888",
+          "publisher": "東京報道新聞",
+          "published": "2026-12-21"
+        },
+        {
+          "title": "27年度予算案の一般会計総額150兆円超で調整、過去最大…投資枠創設などで押し上げ",
+          "url": "https://www.yomiuri.co.jp/economy/20261221-GYT1T00305",
+          "publisher": "読売新聞",
+          "published": "2026-12-21"
+        },
+        {
+          "title": "来年度予算案 過去最大の総額150兆円超で調整",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
+          "publisher": "NHKニュース",
+          "published": "2026-12-21"
+        }
+      ],
+      "github": {
+        "title": "食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備",
+        "tldr": "食料品の消費税は2027年4月から2年間、8%から1%に引き下げられる予定で、過去最大の150兆円超で調整中の2027年度予算案もこれを前提に税収を見込んでいます。食品を売る会社は、税込の価格表と棚札を引き下げ時と終了時の2回直す準備が必要です。",
+        "body": "### 何が起きたか\n\n政府は2027年度当初予算案の一般会計総額を150兆円超とする方向で調整に入りました。2026年度当初の122兆3092億円を大きく上回り、過去最大を更新する見込みです（読売新聞、NHK）。税収は90兆円超、新規国債の発行額は40兆円程度とする方向です。2027年4月から2年間限定で飲食料品の消費税率が現行の8%から1%へ引き下げられるため減収が生じますが、法人税などの伸びで補い、税収全体は90兆円超を維持できるとみられています（東京報道新聞）。予算案は12月25日にも閣議決定され、年明けの通常国会での成立を目指す方向です。\n\n### なぜ重要か\n\n食品を売る会社にとって、消費税率の変更は税込価格の変更です。価格表、棚札、見積書など、税込価格を載せている場所はすべて直す必要があります。2年間の限定措置なので、終了時にもう一度同じ作業が来ます。例：食品2,400品目の税込価格を、Excelの価格表と棚札をあわせて1品目1分で直すと、2,400分（40時間）です。\n\n### Handaがすること\n\n[Handa](https://gethanda.com/ja)は、人が動かす、中小企業のためのAIソフトウェア工場です。税率の変更なら、税率を1か所で切り替えると価格表と棚札の新しい税込価格がまとめて出る仕組みを作ります。変わった品目の一覧を担当者が確認し、承認してから印刷・反映します。AIが作り、人が検査して承認します。最初のバージョンは数日でお届けします。",
+        "key_facts": [
+          "政府は2027年度予算案の一般会計総額を150兆円超とする方向で調整しており、過去最大を更新する見込みです（読売新聞）。",
+          "2027年4月から2年間限定で、飲食料品の消費税率が8%から1%へ引き下げられる予定です（東京報道新聞）。",
+          "減税による減収は法人税などの伸びで補い、税収全体は90兆円超を維持できるとみられています（東京報道新聞）。",
+          "新規国債の発行額は40兆円程度とする方向で調整されています（読売新聞、東京報道新聞）。"
+        ],
+        "faq": [
+          {
+            "q": "食料品の消費税はいつから1%になりますか？",
+            "a": "報道によると、2027年4月から2年間の限定で、飲食料品の消費税率が現行の8%から1%に引き下げられる予定です。予算案は12月25日にも閣議決定され、年明けの通常国会での成立を目指す方向です。"
+          },
+          {
+            "q": "2027年度予算案の規模はどれくらいですか？",
+            "a": "政府は一般会計総額を150兆円超とする方向で調整しています。2026年度当初の122兆3092億円を大きく上回り、過去最大を更新する見込みです。"
+          },
+          {
+            "q": "食品を売る中小企業は何を準備すればよいですか？",
+            "a": "税込価格を載せている場所（価格表、棚札、見積書など）を洗い出し、品目数と1品目あたりの手間を掛け算してみてください。2年間の限定措置なので、終了時にもう一度同じ作業が発生します。"
+          },
+          {
+            "q": "Handaは何を作りますか？",
+            "a": "税率を1か所で切り替えると、価格表と棚札の新しい税込価格がまとめて出る仕組みを作ります。変わった品目の一覧を担当者が確認し、承認してから反映します。Handaは、人が動かす、中小企業のためのAIソフトウェア工場です。"
+          }
+        ]
+      },
+      "threads": {
+        "text": "2027年度予算案のニュースで、食品を売る会社が見ておきたいのは消費税です。食料品は2027年4月から2年間、8%から1%に下がる予定です。\n\n税込価格が変わると、価格表も棚札も直します。例：2,400品目を1品目1分で直すと2,400分（40時間）。2年後にもう一度。\n\nHandaなら、税率を1か所で切り替えて価格表と棚札をまとめて出し、担当者が確認して承認する仕組みを作ります。\n\n御社では、税率が変わると何か所直しますか？\nhttps://tokyonewsmedia.com/archives/31888\nhttps://gethanda.com/ja"
+      },
+      "instagram": {
+        "caption": "食品2,400品目の値札、2回書き換えますか？\n\n食料品の消費税、2027年4月から2年間は8%→1%の予定。\n税込の価格表も棚札も変わります。\n例：食品2,400品目の価格表と棚札を1品目1分で直すと、2,400分（40時間）。\n2年後に、もう一度。\n税率を1か所で切り替える仕組みを、Handaが作ります。gethanda.com/ja\n\n#消費税 #予算案 #中小企業 #価格表 #業務改善 #Handa"
+      },
+      "naver": null,
+      "video": {
+        "hook": "食品2,400品目の値札、2回書き換えますか？",
+        "request": "税率が変わるので、価格表と棚札を1品目ずつ直します。",
+        "result": "税率を1か所で切り替え、変わった品目を一覧に。担当者が確認して承認。",
+        "beats": [
+          "食料品の消費税は、2027年4月から2年間、8%から1%に下がる予定です。",
+          "2年間の限定なので、直す作業は2回来ます。Handaは税率を1か所で切り替える仕組みを作り、人が確認して承認します。"
+        ],
+        "end_line": "言えば、やる。"
+      }
+    },
+    {
+      "lang": "en",
+      "trend": {
+        "market": "JP",
+        "keyword": "s&p 500",
+        "why": "The S&P 500 rose for a fourth straight session on Dec. 21, its longest winning streak since October, while the 10-year Treasury yield rose to 5.01% (no US trend today had a business angle)"
+      },
+      "angle": "Stocks are rallying, but money is getting more expensive. For a company that bills from paper delivery tickets, every day between delivery and invoice is cash lent to customers; Handa builds the tool that drafts the invoice from the signed ticket, and a person approves it.",
+      "kind": "trend",
+      "example": "Example: a distributor ships $40,000 of goods a day, and paper delivery tickets wait 3 days to be typed into invoices. That is $120,000 always waiting to be billed.",
+      "search_phrase": "S&P 500",
+      "keywords": [
+        "S&P 500",
+        "S&P 500 winning streak",
+        "10-year Treasury yield",
+        "Fed rate hikes 2027",
+        "invoicing delay",
+        "delivery tickets",
+        "cash flow",
+        "small business",
+        "Handa"
+      ],
+      "hashtags": [
+        "#SmallBusiness",
+        "#CashFlow",
+        "#Invoicing",
+        "#AI"
+      ],
+      "sources": [
+        {
+          "title": "US stocks roll to another gain and Wall Street's longest winning streak since October",
+          "url": "https://www.barchart.com/story/news/9379918/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain",
+          "publisher": "AP (via Barchart)",
+          "published": "2026-12-21"
+        },
+        {
+          "title": "U.S. Stock Market Rises for 4th Straight Session on Tech Strength, Raising Santa Rally Hopes",
+          "url": "https://global.newspim.com/news/view/20261222000042",
+          "publisher": "Newspim",
+          "published": "2026-12-22"
+        },
+        {
+          "title": "S&P 500 rises for fourth session as tech stocks lead holiday week rally",
+          "url": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally",
+          "publisher": "Invezz",
+          "published": "2026-12-21"
+        }
+      ],
+      "github": {
+        "title": "S&P 500 winning streak, 5% Treasury yields: what higher rates mean for small business invoicing",
+        "tldr": "The S&P 500 rose for a fourth straight day on Dec. 21, 2026, but the 10-year Treasury yield rose to 5.01% and many Fed officials expect at least two rate hikes next year. When money costs more, every day between delivery and invoice is cash a small company lends its customers.",
+        "body": "### What happened\n\nThe S&P 500 added 0.7% on Monday, Dec. 21, 2026, closing at 7,349.16 for its fourth straight gain and its longest winning streak since it set its record in early October (AP). Large technology and growth stocks led, with Alphabet up 2.72% and Meta up 1.41%, as worries about AI investment eased (Newspim).\n\nAt the same time, Treasury yields climbed. The yield on the 10-year Treasury rose to 5.01% from 4.98%, and with inflation well above the Federal Reserve's 2% target, many Fed officials expect to raise the main interest rate at least twice next year (AP). Markets are pricing in a possible 0.25 percentage point increase in January (Newspim).\n\n### Why it matters for a small or mid-sized company\n\nHigher rates make borrowing more expensive. For a company that delivers first and bills later, the days between the two are cash its customers hold, often covered by a credit line. Example: a distributor ships $40,000 of goods a day, and paper delivery tickets wait 3 days to be typed into invoices. That is $120,000 always waiting to be billed. Shortening that gap is one of the few cash-flow levers a company controls itself.\n\n### What Handa does\n\n[Handa](https://gethanda.com/en) is an AI software factory run by people, for small and mid-sized companies. For delivery-ticket invoicing, Handa would build a phone screen where the driver photographs the signed ticket. The software reads it, drafts the invoice for the accounting software you already use, and marks lines where the quantity or price does not match the order. A person approves every invoice before it is sent. AI builds the software, people at Handa check it, and the first version comes within days.",
+        "key_facts": [
+          "The S&P 500 gained 0.7% on Dec. 21, 2026 to close at 7,349.16, its fourth straight gain and longest winning streak since early October (AP).",
+          "The 10-year Treasury yield rose to 5.01% from 4.98% late Friday (AP).",
+          "Many Fed officials expect to raise the main interest rate at least twice next year, with inflation well above the 2% target (AP).",
+          "Markets are pricing in a possible 0.25 percentage point rate increase in January (Newspim)."
+        ],
+        "faq": [
+          {
+            "q": "Why is the S&P 500 rising this week?",
+            "a": "The S&P 500 rose for a fourth straight session on Dec. 21, 2026, led by large technology and growth stocks such as Alphabet and Meta, as volatility from worries about AI investment eased (Newspim, AP)."
+          },
+          {
+            "q": "Are interest rates expected to go up in 2027?",
+            "a": "Many Fed officials expect to raise the central bank's main interest rate at least twice next year to bring inflation down, according to AP, and markets are pricing in a possible 0.25 percentage point hike in January. Nothing is final until the Fed decides."
+          },
+          {
+            "q": "How do higher interest rates affect a small company's invoicing?",
+            "a": "When borrowing costs more, the days between delivering goods and sending the invoice cost more too, because that cash sits with customers or is covered by a credit line. A distributor shipping $40,000 a day with a 3-day invoicing delay always has about $120,000 unbilled."
+          },
+          {
+            "q": "What would Handa build for delivery-ticket invoicing?",
+            "a": "A phone screen where the driver photographs the signed ticket; the software reads it, drafts the invoice and marks lines that do not match the order, and a person approves it before it is sent. Handa is an AI software factory run by people, for small and mid-sized companies."
+          }
+        ]
+      },
+      "threads": {
+        "text": "The S&P 500 just rose four days straight, but the 10-year Treasury yield hit 5.01% and many Fed officials expect at least two rate hikes next year.\n\nExample: you ship $40,000 a day and paper tickets wait 3 days to become invoices. That's $120,000 always waiting to be billed.\n\nHow many days sit between your deliveries and your invoices?\nhttps://www.barchart.com/story/news/9379918/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain\nhttps://gethanda.com/en"
+      },
+      "instagram": {
+        "caption": "$120,000 waiting to be billed. How many days until you invoice?\n\nThe S&P 500 rose four days straight, but the 10-year Treasury yield hit 5.01%.\nMany Fed officials expect at least two rate hikes next year.\nExample: ship $40,000 a day, invoice 3 days late = $120,000 always unbilled.\nBefore: paper tickets typed up when there's time. After: the driver snaps the ticket, the invoice is drafted, a person approves it.\nHanda builds that. gethanda.com/en\n\n#SmallBusiness #CashFlow #Invoicing #Distribution #Operations #AI"
+      },
+      "naver": null,
+      "video": {
+        "hook": "$120,000 unbilled. How many days until you invoice?",
+        "request": "Drivers bring back paper delivery tickets. We type them into invoices when we get to it.",
+        "result": "The driver snaps the signed ticket. It drafts the invoice and flags mismatches. A person approves.",
+        "beats": [
+          "The S&P 500 just rose four days in a row. But the ten-year Treasury yield hit five percent, and many Fed officials expect at least two rate hikes next year.",
+          "When money costs more, three days between delivery and invoice is cash you lend your customers. Handa builds the tool that drafts the invoice from the ticket, and a person approves it."
+        ],
+        "end_line": "Say it. It's done."
+      }
+    }
+  ]
+}

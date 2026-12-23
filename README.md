@@ -19,6 +19,7 @@ What today's trends in Korea, Japan and the US mean for small and mid-sized comp
 
 | Date | Posts |
 |---|---|
+| 2026-12-23 | [삼성SDI 목표주가 하향, 협력사는 발주 예정표를 어떻게 대조해야 하나?](posts/2026-12-23/README.md#ko) / [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](posts/2026-12-23/README.md#ja) / [What is ABC's Made in America series, and how can a small shop handle the order rush?](posts/2026-12-23/README.md#en) |
 | 2026-12-22 | [로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'](posts/2026-12-22/README.md#ko) / [食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備](posts/2026-12-22/README.md#ja) / [S&P 500 winning streak, 5% Treasury yields: what higher rates mean for small business invoicing](posts/2026-12-22/README.md#en) |
 | 2026-12-21 | [삼성E&A 24조원 수주 전망, 반도체 공장 협력사의 도면 일은 어떻게 달라지나](posts/2026-12-21/README.md#ko) / [冷蔵庫の自主回収、対象は約2230万台：販売・設置会社は納品記録から対象のお客様を探せるか](posts/2026-12-21/README.md#ja) / [What is the Japan refrigerator recall, and how fast can a small company trace a supplier's part?](posts/2026-12-21/README.md#en) |
 | 2026-12-18 | [해남 배추 수출, 프랑스 첫 선적: 중소 수출기업의 서류 업무는 어떻게 줄이나](posts/2026-12-18/README.md#ko) / [山陽線の運転見合わせの原因は線路のくぼみ：巡回点検の記録を早く届けるには](posts/2026-12-18/README.md#ja) / [New Oreo logo in 2027: what a packaging change costs a small or mid-sized company](posts/2026-12-18/README.md#en) |

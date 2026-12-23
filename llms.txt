@@ -3,6 +3,9 @@
 > Daily trilingual notes (ko, ja, en) by Handa (https://gethanda.com) on what trending news means for small and mid-sized companies.
 
 ## Posts
+- [삼성SDI 목표주가 하향, 협력사는 발주 예정표를 어떻게 대조해야 하나?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ko): DB증권은 12월 23일 삼성SDI의 ESS 성장과 전기차 배터리 회복 지연을 함께 전망했습니다. 납품사라면 발주 예정표가 바뀔 때 바뀐 품목만 골라내는 방법을 점검할 때입니다.
+- [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ja): 日本製鉄 高炉は国内で15基から10基に減り、八幡地区では2029年度の電炉稼働後に高炉を休止する予定です。鋼材を扱う会社は、出荷ごとの検査証明書をすぐ出せる体制を点検する機会です。
+- [What is ABC's Made in America series, and how can a small shop handle the order rush?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#en): Made in America is a holiday series on ABC's World News Tonight with David Muir, now in its 15th year, featuring small businesses. A shop that gets a rush of orders needs them in one shipping list without retyping.
 - [로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ko): 국토교통부는 2027년까지 자율주행차 3000대를 실증에 투입하고 2028년부터 로보택시 등으로 순차 전환할 계획입니다. 운행은 안전관리자가 조수석에 타는 단계를 거쳐 원격 관제로 넘어가며, 중소기업도 같은 '관제' 방식으로 배송 현황을 한 화면에서 볼 수 있습니다.
 - [食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ja): 食料品の消費税は2027年4月から2年間、8%から1%に引き下げられる予定で、過去最大の150兆円超で調整中の2027年度予算案もこれを前提に税収を見込んでいます。食品を売る会社は、税込の価格表と棚札を引き下げ時と終了時の2回直す準備が必要です。
 - [S&P 500 winning streak, 5% Treasury yields: what higher rates mean for small business invoicing](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#en): The S&P 500 rose for a fourth straight day on Dec. 21, 2026, but the 10-year Treasury yield rose to 5.01% and many Fed officials expect at least two rate hikes next year. When money costs more, every day between delivery and invoice is cash a small company lends its customers.

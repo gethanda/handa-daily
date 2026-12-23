@@ -3,6 +3,9 @@
 > Daily trilingual notes (ko, ja, en) by Handa (https://gethanda.com) on what trending news means for small and mid-sized companies.
 
 ## Posts
+- [기아 PV5 7만 대 돌파: 우리 회사 차를 전기 밴으로 바꾸기 전에 볼 숫자](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ko): 기아 PV5는 2026년 10월까지 누적 7만 1,074대가 팔린 목적 기반 차량(PBV)입니다. 회사 차를 바꿀지 정하려면 차량별 하루 주행거리와 싣는 짐을 먼저 봐야 하고, 주행거리는 운행일지에서 나옵니다.
+- [トヨタの全固体電池はいつ実用化？「最初は少量」から考える、少量品の見積もりコスト](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ja): トヨタは全固体電池の生産準備に入り、2027～28年の実用化を目指しています。最初は少量から始まり、課題はコストだとCTOは述べています。少量品では見積もりのような固定の手間が1個あたりの原価に重くのるため、中小の加工会社もここを見直す価値があります。
+- [Core inflation is at a three-year high: what does it do to quotes you have already sent?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#en): US core inflation (core PCE) rose to 3.4% in November 2026, a three-year high. For a company that quotes jobs, a 3.4% rise in costs on a job with a 15% margin takes about 19% of the profit, so open quotes need rechecking whenever supplier prices change.
 - [삼성SDI 목표주가 하향, 협력사는 발주 예정표를 어떻게 대조해야 하나?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ko): DB증권은 12월 23일 삼성SDI의 ESS 성장과 전기차 배터리 회복 지연을 함께 전망했습니다. 납품사라면 발주 예정표가 바뀔 때 바뀐 품목만 골라내는 방법을 점검할 때입니다.
 - [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ja): 日本製鉄 高炉は国内で15基から10基に減り、八幡地区では2029年度の電炉稼働後に高炉を休止する予定です。鋼材を扱う会社は、出荷ごとの検査証明書をすぐ出せる体制を点検する機会です。
 - [What is ABC's Made in America series, and how can a small shop handle the order rush?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#en): Made in America is a holiday series on ABC's World News Tonight with David Muir, now in its 15th year, featuring small businesses. A shop that gets a rush of orders needs them in one shipping list without retyping.

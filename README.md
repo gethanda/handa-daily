@@ -19,6 +19,7 @@ What today's trends in Korea, Japan and the US mean for small and mid-sized comp
 
 | Date | Posts |
 |---|---|
+| 2026-12-25 | [이마트 할인 행사 기간과 조건 정리: 납품하는 중소기업이 행사 정산에서 볼 것](posts/2026-12-25/README.md#ko) / [サイバーキャブの価格と月額299ドルに含まれるもの：保守契約の期限管理へのヒント](posts/2026-12-25/README.md#ja) / [What does the Tesla Cybercab subscription include, and what can service companies learn from it?](posts/2026-12-25/README.md#en) |
 | 2026-12-24 | [기아 PV5 7만 대 돌파: 우리 회사 차를 전기 밴으로 바꾸기 전에 볼 숫자](posts/2026-12-24/README.md#ko) / [トヨタの全固体電池はいつ実用化？「最初は少量」から考える、少量品の見積もりコスト](posts/2026-12-24/README.md#ja) / [Core inflation is at a three-year high: what does it do to quotes you have already sent?](posts/2026-12-24/README.md#en) |
 | 2026-12-23 | [삼성SDI 목표주가 하향, 협력사는 발주 예정표를 어떻게 대조해야 하나?](posts/2026-12-23/README.md#ko) / [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](posts/2026-12-23/README.md#ja) / [What is ABC's Made in America series, and how can a small shop handle the order rush?](posts/2026-12-23/README.md#en) |
 | 2026-12-22 | [로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'](posts/2026-12-22/README.md#ko) / [食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備](posts/2026-12-22/README.md#ja) / [S&P 500 winning streak, 5% Treasury yields: what higher rates mean for small business invoicing](posts/2026-12-22/README.md#en) |

@@ -7,7 +7,7 @@
 
 <p align="center"><b>말하면, 한다.</b> · <b>現場の声を、業務ソフトに。</b> · <b>Say it. It's done.</b></p>
 
-<p align="center"><a href="https://gethanda.com">Website</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/expertgeneralist">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily/releases">Daily videos</a> · <a href="https://github.com/gethanda/handa-daily/discussions">Discussions</a></p>
+<p align="center"><a href="https://gethanda.com">Website</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/handa_global">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily/releases">Daily videos</a> · <a href="https://github.com/gethanda/handa-daily/discussions">Discussions</a></p>
 
 # Handa Daily
 

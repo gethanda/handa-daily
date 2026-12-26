@@ -5,9 +5,9 @@
   </picture></a>
 </p>
 
-<p align="center"><b>말하면, 한다.</b> · <b>言えば、やる。</b> · <b>Say it. It's done.</b></p>
+<p align="center"><b>말하면, 한다.</b> · <b>現場の声を、業務ソフトに。</b> · <b>Say it. It's done.</b></p>
 
-<p align="center"><a href="https://gethanda.com">Website</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://github.com/gethanda/handa-daily/releases">Daily videos</a> · <a href="https://github.com/gethanda/handa-daily/discussions">Discussions</a></p>
+<p align="center"><a href="https://gethanda.com">Website</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/expertgeneralist">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily/releases">Daily videos</a> · <a href="https://github.com/gethanda/handa-daily/discussions">Discussions</a></p>
 
 # Handa Daily
 
@@ -15,7 +15,7 @@ What today's trends in Korea, Japan and the US mean for small and mid-sized comp
 
 한국·일본·미국의 오늘의 화제가 중소기업의 일에 주는 의미를 매일 한국어·일본어·영어로 정리합니다. [한다](https://gethanda.com) — 사람이 운영하는 중소기업의 AI 소프트웨어 공장.
 
-日本・韓国・米国の今日の話題が中小企業の仕事にどう関わるかを、毎日3言語でまとめます。[Handa](https://gethanda.com/ja) — 人が動かす、中小企業のためのAIソフトウェア工場。
+日本・韓国・米国の今日の話題が中小企業の仕事にどう関わるかを、毎日3言語でまとめます。[Handa](https://gethanda.com/ja) — 人が運営する、中小企業向けのAIソフトウェア工場。業務ソフトの開発・運用を担います。
 
 | Date | Posts |
 |---|---|

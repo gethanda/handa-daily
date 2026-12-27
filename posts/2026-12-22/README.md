@@ -1,12 +1,12 @@
 ---
 title: "Handa Daily 2026-12-22"
 date: 2026-12-22
-keywords: ["10-year Treasury yield", "2027年度予算案", "Fed rate hikes 2027", "Handa", "S&P 500", "S&P 500 winning streak", "cash flow", "delivery tickets", "invoicing delay", "small business", "中小企業", "予算案", "価格表", "値札", "棚札", "消費税 1%", "消費税 減税 いつから", "税込価格", "食料品の消費税", "로보택시", "로보택시 상용화", "배송 현황", "업무자동화", "원격 관제", "자율주행 3000대", "자율주행 실증", "중소기업", "한다", "확인 전화"]
+keywords: ["2027年度予算案", "Handa", "中小企業", "予算案", "価格表", "値札", "棚札", "消費税 1%", "消費税 減税 いつから", "税込価格", "食料品の消費税", "로보택시", "로보택시 상용화", "배송 현황", "업무자동화", "원격 관제", "자율주행 3000대", "자율주행 실증", "중소기업", "한다", "확인 전화"]
 ---
 
 # Handa Daily · 2026-12-22
 
-[한국어](#ko) · [日本語](#ja) · [English](#en)
+[한국어](#ko) · [日本語](#ja)
 
 ---
 
@@ -116,61 +116,5 @@ keywords: ["10-year Treasury yield", "2027年度予算案", "Fed rate hikes 2027
 #消費税 #予算案 #中小企業 #業務改善
 
 [gethanda.com/ja](https://gethanda.com/ja)
-
----
-
-<a id="en"></a>
-## S&P 500 winning streak, 5% Treasury yields: what higher rates mean for small business invoicing
-
-**Short answer:** The S&P 500 rose for a fourth straight day on Dec. 21, 2026, but the 10-year Treasury yield rose to 5.01% and many Fed officials expect at least two rate hikes next year. When money costs more, every day between delivery and invoice is cash a small company lends its customers.
-
-[![$120,000 unbilled. How many days until you invoice?](en.png)](https://github.com/gethanda/handa-daily/releases/download/daily-2026-12-22/handa-2026-12-22-en.mp4)
-▶ [Watch the video](https://github.com/gethanda/handa-daily/releases/download/daily-2026-12-22/handa-2026-12-22-en.mp4)
-
-### What happened
-
-The S&P 500 added 0.7% on Monday, Dec. 21, 2026, closing at 7,349.16 for its fourth straight gain and its longest winning streak since it set its record in early October (AP). Large technology and growth stocks led, with Alphabet up 2.72% and Meta up 1.41%, as worries about AI investment eased (Newspim).
-
-At the same time, Treasury yields climbed. The yield on the 10-year Treasury rose to 5.01% from 4.98%, and with inflation well above the Federal Reserve's 2% target, many Fed officials expect to raise the main interest rate at least twice next year (AP). Markets are pricing in a possible 0.25 percentage point increase in January (Newspim).
-
-### Why it matters for a small or mid-sized company
-
-Higher rates make borrowing more expensive. For a company that delivers first and bills later, the days between the two are cash its customers hold, often covered by a credit line. Example: a distributor ships $40,000 of goods a day, and paper delivery tickets wait 3 days to be typed into invoices. That is $120,000 always waiting to be billed. Shortening that gap is one of the few cash-flow levers a company controls itself.
-
-### What Handa does
-
-[Handa](https://gethanda.com/en) is an AI software factory run by people, for small and mid-sized companies. For delivery-ticket invoicing, Handa would build a phone screen where the driver photographs the signed ticket. The software reads it, drafts the invoice for the accounting software you already use, and marks lines where the quantity or price does not match the order. A person approves every invoice before it is sent. AI builds the software, people at Handa check it, and the first version comes within days.
-
-### Key facts
-- The S&P 500 gained 0.7% on Dec. 21, 2026 to close at 7,349.16, its fourth straight gain and longest winning streak since early October (AP).
-- The 10-year Treasury yield rose to 5.01% from 4.98% late Friday (AP).
-- Many Fed officials expect to raise the main interest rate at least twice next year, with inflation well above the 2% target (AP).
-- Markets are pricing in a possible 0.25 percentage point rate increase in January (Newspim).
-
-### FAQ
-**Why is the S&P 500 rising this week?**
-
-The S&P 500 rose for a fourth straight session on Dec. 21, 2026, led by large technology and growth stocks such as Alphabet and Meta, as volatility from worries about AI investment eased (Newspim, AP).
-
-**Are interest rates expected to go up in 2027?**
-
-Many Fed officials expect to raise the central bank's main interest rate at least twice next year to bring inflation down, according to AP, and markets are pricing in a possible 0.25 percentage point hike in January. Nothing is final until the Fed decides.
-
-**How do higher interest rates affect a small company's invoicing?**
-
-When borrowing costs more, the days between delivering goods and sending the invoice cost more too, because that cash sits with customers or is covered by a credit line. A distributor shipping $40,000 a day with a 3-day invoicing delay always has about $120,000 unbilled.
-
-**What would Handa build for delivery-ticket invoicing?**
-
-A phone screen where the driver photographs the signed ticket; the software reads it, drafts the invoice and marks lines that do not match the order, and a person approves it before it is sent. Handa is an AI software factory run by people, for small and mid-sized companies.
-
-### Sources
-- [US stocks roll to another gain and Wall Street's longest winning streak since October](https://www.barchart.com/story/news/9379918/us-stocks-tick-higher-as-wall-street-heads-for-a-4th-straight-gain) (AP (via Barchart), 2026-12-21)
-- [U.S. Stock Market Rises for 4th Straight Session on Tech Strength, Raising Santa Rally Hopes](https://global.newspim.com/news/view/20261222000042) (Newspim, 2026-12-22)
-- [S&P 500 rises for fourth session as tech stocks lead holiday week rally](https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally) (Invezz, 2026-12-21)
-
-#SmallBusiness #CashFlow #Invoicing #AI
-
-[gethanda.com/en](https://gethanda.com/en)
 
 ---

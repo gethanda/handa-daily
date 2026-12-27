@@ -1,12 +1,12 @@
 ---
 title: "Handa Daily 2026-12-26"
 date: 2026-12-26
-keywords: ["741 Performance", "ABF 기판 납기", "FC-BGA", "Handa", "Jaylen Brown", "Jaylen Brown ANTA deal", "contract manufacturing", "product spec sheet", "sample approval", "small business software", "tech pack", "ららぽーと豊洲", "ららぽーと豊洲 年末年始", "中小企業", "出荷カレンダー", "年末年始 休業案内", "業務効率化", "納品日 管理", "豊洲市場 初市", "豊洲市場 年末年始", "발주 시점 계산", "발주점", "삼성전기", "삼성전기 기판", "자재 납기", "자재관리", "중소기업 업무 자동화", "한다"]
+keywords: ["ABF 기판 납기", "FC-BGA", "Handa", "ららぽーと豊洲", "ららぽーと豊洲 年末年始", "中小企業", "出荷カレンダー", "年末年始 休業案内", "業務効率化", "納品日 管理", "豊洲市場 初市", "豊洲市場 年末年始", "발주 시점 계산", "발주점", "삼성전기", "삼성전기 기판", "자재 납기", "자재관리", "중소기업 업무 자동화", "한다"]
 ---
 
 # Handa Daily · 2026-12-26
 
-[한국어](#ko) · [日本語](#ja) · [English](#en)
+[한국어](#ko) · [日本語](#ja)
 
 ---
 
@@ -109,56 +109,5 @@ AI 반도체용 기판이 모자라자 고객사가 기판 공장 증설 비용�
 #年末年始 #出荷管理 #物流 #中小企業 #業務効率化
 
 [gethanda.com/ja](https://gethanda.com/ja)
-
----
-
-<a id="en"></a>
-## Jaylen Brown ANTA deal: what a small brand should own when someone else makes the product
-
-**Short answer:** In the Jaylen Brown ANTA deal, Brown keeps 100% of his 741 Performance brand while ANTA supplies factories and distribution. A small company with an outside factory should also own the record of its specs: every sample comment, every change, and who approved it.
-
-[![Which version of your spec is the factory using right now?](en.png)](https://github.com/gethanda/handa-daily/releases/download/daily-2026-12-26/handa-2026-12-26-en.mp4)
-▶ [Watch the video](https://github.com/gethanda/handa-daily/releases/download/daily-2026-12-26/handa-2026-12-26-en.mp4)
-
-### What happened
-
-Jaylen Brown and ANTA have announced plans for a multiyear partnership. Brown would keep full ownership of 741 Performance and its intellectual property, and use ANTA's factories and distribution network to sell the brand globally. He also becomes chief innovation officer of ANTA Basketball. The first products together are expected in mid-2027, and House of Heat reports that the final terms are still being worked out (Hypebeast). The brand's CEO confirmed the partnership to The Philadelphia Inquirer.
-
-### Why it matters
-
-Many small companies own a brand and pay someone else to make the product. The contract settles who owns the name. Then the samples start, and each round brings changes in emails, calls and marked-up photos while the spec sheet falls behind. As an example, 24 products with 3 sample rounds each, at 25 minutes to move the comments into the spec sheet, is 1,800 minutes, or 30 hours a season.
-
-### What Handa does
-
-[Handa](https://gethanda.com/en) is an AI software factory run by people, for small and mid-sized companies. For this job it would build a tool that puts each sample comment on the right line of the product's spec, next to the old value, for you to approve before the factory gets it. Comments it can't place go to a person. A person checks the software and signs it off, and the first version takes days.
-
-### Key facts
-- Jaylen Brown keeps 100% ownership of 741 Performance under the ANTA partnership.
-- ANTA would provide factories and a distribution network to sell 741 globally.
-- The first joint products are expected in mid-2027.
-- Brown also becomes chief innovation officer of ANTA Basketball.
-- The final terms are reportedly still being worked out.
-
-### FAQ
-**Does Jaylen Brown still own 741 after the ANTA deal?**
-
-Yes. Reports from ESPN and The Philadelphia Inquirer say Brown keeps 100% ownership of 741 Performance, and Hypebeast reports that this includes its intellectual property.
-
-**What should a small brand keep when it uses an outside factory?**
-
-Beyond the brand name, keep the current spec for each product, every change made during sampling, and a record of who approved it and when. Without that, it's hard to show which version the factory should have made.
-
-**How could Handa help with sample comments and specs?**
-
-Handa would build a tool that takes comments from emails and photos, places each one on the right line of the product's spec, and waits for your approval before the factory gets the new version. Unclear comments go to a person.
-
-### Sources
-- [Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership](https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership) (Hypebeast, 2026-12-24)
-- [Jaylen Brown's 741 sneaker brand partners with ANTA after Sixers star weighs in on Nike controversy](https://www.inquirer.com/sixers/jaylen-brown-anta-741-nike-lebron-james-kevin-durant-20261224.html) (The Philadelphia Inquirer, 2026-12-24)
-- [Sources: 76ers' Jaylen Brown partners with ANTA to power 741](https://www.espn.com/nba/story/_/id/50874352/sources-76ers-jaylen-brown-partners-anta-power-741) (ESPN, 2026-12-24)
-
-#Manufacturing #ProductDevelopment #SmallBusiness #Operations
-
-[gethanda.com/en](https://gethanda.com/en)
 
 ---

@@ -1,26 +1,29 @@
 # Handa Daily
 
-> Daily trilingual notes (ko, ja, en) by Handa (https://gethanda.com) on what trending news means for small and mid-sized companies.
+> Notes by Handa (https://gethanda.com) on everyday work at small and mid-sized companies, in Korean, Japanese and English.
 
-## Posts
-- [삼성전기 기판 증설과 납기 48~56주: 납기가 늘면 발주 시점은 어떻게 바꿔야 하나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-26/README.md#ko): 삼성전기 기판 증설에 엔비디아가 자금을 대기로 한 것은 ABF 기판 납기가 12주에서 48~56주로 길어졌기 때문입니다. 납기가 늘면 발주 시점도 당겨야 하며, 기본 계산은 '하루 사용량 × 납기 일수 + 안전재고'입니다.
-- [ららぽーと豊洲と豊洲市場の年末年始2026-2027：始まる日の違いと、取引先の休業日をまとめる方法](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-26/README.md#ja): ららぽーと豊洲は2026年12月31日までカウントダウンセール、2027年1月1日からバーゲンを開催します。豊洲市場は12月31日から1月4日まで休市で、初市は1月5日です。取引先の休みも会社ごとに違うため、出荷の前に受け取りの再開日を一覧にしておくと安心です。
-- [이마트 할인 행사 기간과 조건 정리: 납품하는 중소기업이 행사 정산에서 볼 것](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#ko): 이마트 할인 행사(창립 33주년 2차)는 2026년 12월 24~30일이며, 블랙앵거스 윗등심살 50%와 한우 등심·채끝 30%는 24~25일에만 적용됩니다. 이렇게 품목마다 기간과 할인율이 다르면, 행사 단가로 납품하는 회사는 정산서를 줄마다 확인해야 합니다.
-- [サイバーキャブの価格と月額299ドルに含まれるもの：保守契約の期限管理へのヒント](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#ja): テスラのサイバーキャブは車両2万9,990ドルに加えて月額299ドルの契約が必要で、自動運転機能のほかタイヤ交換や安全点検も含まれます。契約が切れると走行できません。保守契約を持つ中小企業にとっては、期限切れに必ず気づける仕組みが参考になります。
-- [What does the Tesla Cybercab subscription include, and what can service companies learn from it?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#en): The Tesla Cybercab subscription costs $299 a month on top of the $29,990 car and covers self-driving, tire replacements, windshield service, camera cleaning, inspections and roadside assistance. For companies that sell service contracts, the lesson is one clear list of what is covered.
-- [기아 PV5 7만 대 돌파: 우리 회사 차를 전기 밴으로 바꾸기 전에 볼 숫자](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ko): 기아 PV5는 2026년 10월까지 누적 7만 1,074대가 팔린 목적 기반 차량(PBV)입니다. 회사 차를 바꿀지 정하려면 차량별 하루 주행거리와 싣는 짐을 먼저 봐야 하고, 주행거리는 운행일지에서 나옵니다.
-- [トヨタの全固体電池はいつ実用化？「最初は少量」から考える、少量品の見積もりコスト](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ja): トヨタは全固体電池の生産準備に入り、2027～28年の実用化を目指しています。最初は少量から始まり、課題はコストだとCTOは述べています。少量品では見積もりのような固定の手間が1個あたりの原価に重くのるため、中小の加工会社もここを見直す価値があります。
-- [Core inflation is at a three-year high: what does it do to quotes you have already sent?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#en): US core inflation (core PCE) rose to 3.4% in November 2026, a three-year high. For a company that quotes jobs, a 3.4% rise in costs on a job with a 15% margin takes about 19% of the profit, so open quotes need rechecking whenever supplier prices change.
-- [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ja): 日本製鉄 高炉は国内で15基から10基に減り、八幡地区では2029年度の電炉稼働後に高炉を休止する予定です。鋼材を扱う会社は、出荷ごとの検査証明書をすぐ出せる体制を点検する機会です。
-- [What is ABC's Made in America series, and how can a small shop handle the order rush?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#en): Made in America is a holiday series on ABC's World News Tonight with David Muir, now in its 15th year, featuring small businesses. A shop that gets a rush of orders needs them in one shipping list without retyping.
-- [로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ko): 국토교통부는 2027년까지 자율주행차 3000대를 실증에 투입하고 2028년부터 로보택시 등으로 순차 전환할 계획입니다. 운행은 안전관리자가 조수석에 타는 단계를 거쳐 원격 관제로 넘어가며, 중소기업도 같은 '관제' 방식으로 배송 현황을 한 화면에서 볼 수 있습니다.
-- [食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ja): 食料品の消費税は2027年4月から2年間、8%から1%に引き下げられる予定で、過去最大の150兆円超で調整中の2027年度予算案もこれを前提に税収を見込んでいます。食品を売る会社は、税込の価格表と棚札を引き下げ時と終了時の2回直す準備が必要です。
-- [삼성E&A 24조원 수주 전망, 반도체 공장 협력사의 도면 일은 어떻게 달라지나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#ko): 하나증권은 삼성E&A가 2029년까지 삼성전자 공장 공사를 약 24조원 더 수주할 것으로 추산했습니다(2027년 7조, 2028년 10조, 2029년 7조원). 공사가 실제로 늘면 배관·설비 협력사에는 도면을 가공 목록으로 옮기는 일이 먼저 쌓입니다.
-- [冷蔵庫の自主回収、対象は約2230万台：販売・設置会社は納品記録から対象のお客様を探せるか](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#ja): 冷蔵庫の自主回収は、自動製氷機の給水ポンプの部品が食品衛生法の材質規格を超えていたため、6社が約2230万台を対象に届け出たものです。部品は1社の製造で、販売や設置を担う会社には、どのお客様にどの品番を納めたかをすぐ出せる記録が求められます。
-- [What is the Japan refrigerator recall, and how fast can a small company trace a supplier's part?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#en): The Japan refrigerator recall covers about 22.3 million household fridges whose ice-maker pumps use a gear from one supplier, Nidec Instruments, that exceeded a Japanese material limit. The lesson for small manufacturers: know which orders contain which supplier parts before the call comes.
-- [해남 배추 수출, 프랑스 첫 선적: 중소 수출기업의 서류 업무는 어떻게 줄이나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#ko): 해남 배추 3.5t이 12월 14일 광양항에서 선적돼 처음으로 프랑스에 수출됩니다. 수출 시장이 늘수록 바이어별 서류 양식도 늘어나므로, 인보이스와 패킹리스트 초안을 프로그램이 만들고 사람이 확인하는 방식이 중소 수출기업의 시간을 아낍니다.
-- [山陽線の運転見合わせの原因は線路のくぼみ：巡回点検の記録を早く届けるには](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#ja): 12月17日、JR山陽線で巡回中の社員が線路のくぼみを見つけ、上り線が約40分運転を見合わせました。巡回の価値は発見がすぐ判断する人に届くかで決まり、中小企業では紙と転記をやめた点検アプリがその時間を縮めます。
-- [New Oreo logo in 2027: what a packaging change costs a small or mid-sized company](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#en): A leaked new Oreo logo is expected on US packaging as early as January 2027, replacing a slanted design used since 2001. For a small company, the cost of any logo or packaging change is updating every label, spec sheet and price list; keeping one product record that generates them cuts that work.
-- [앤트로픽 클로드 '모델 라우터'란? 중소기업 업무 자동화에 주는 의미](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ko): 모델 라우터는 앤트로픽이 기업용 클로드에 베타로 넣은 기능으로, 업무 성격에 따라 하이쿠·소넷·오퍼스 5.5 중 하나와 추론 수준을 자동으로 고릅니다. 중소기업에게 주는 교훈은 AI를 '가장 좋은 모델'이 아니라 '일에 맞는 도구'로 고르라는 것입니다.
-- [日銀 利上げで政策金利1.5％へ：中小企業が今見直すべき手作業](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ja): 日銀は12月17日からの会合で政策金利を1.25％程度から1.5％程度へ引き上げる方向で議論しています（約31年ぶりの高水準）。借入コストが上がる局面では、FAX注文の打ち直しのような手作業を減らすことが中小企業の利益を守る近道です。
-- [Why is Chipotle removing nonstick grill plates, and what does a fast process change take?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#en): Chipotle nonstick grill plates are being removed from the top plate of grills in about 2,000 restaurants after online backlash, with a new cooking procedure. A change like this only sticks when every checklist, form and record changes with it, which is the software work most small companies have no team for.
+## Entries
+- [장부 재고와 실제 재고가 안 맞는 이유: 개수보다 '적은 시각'부터 재 보기](https://github.com/gethanda/handa-daily/blob/main/entries/2026-12-29/ko-inventory-count-mismatch/README.md) (ko, 2026-12-29)
+
+## Earlier notes
+- [삼성전기 기판 증설과 납기 48~56주: 납기가 늘면 발주 시점은 어떻게 바꿔야 하나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-26/README.md#ko) (ko, 2026-12-26)
+- [ららぽーと豊洲と豊洲市場の年末年始2026-2027：始まる日の違いと、取引先の休業日をまとめる方法](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-26/README.md#ja) (ja, 2026-12-26)
+- [이마트 할인 행사 기간과 조건 정리: 납품하는 중소기업이 행사 정산에서 볼 것](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#ko) (ko, 2026-12-25)
+- [サイバーキャブの価格と月額299ドルに含まれるもの：保守契約の期限管理へのヒント](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#ja) (ja, 2026-12-25)
+- [What does the Tesla Cybercab subscription include, and what can service companies learn from it?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-25/README.md#en) (en, 2026-12-25)
+- [기아 PV5 7만 대 돌파: 우리 회사 차를 전기 밴으로 바꾸기 전에 볼 숫자](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ko) (ko, 2026-12-24)
+- [トヨタの全固体電池はいつ実用化？「最初は少量」から考える、少量品の見積もりコスト](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#ja) (ja, 2026-12-24)
+- [Core inflation is at a three-year high: what does it do to quotes you have already sent?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-24/README.md#en) (en, 2026-12-24)
+- [日本製鉄の高炉はどうなる？鋼材加工会社が見直したいミルシート管理](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#ja) (ja, 2026-12-23)
+- [What is ABC's Made in America series, and how can a small shop handle the order rush?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-23/README.md#en) (en, 2026-12-23)
+- [로보택시 상용화는 언제? 국토부 자율주행 3000대 실증 로드맵과 '원격 관제'](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ko) (ko, 2026-12-22)
+- [食料品の消費税はいつから1%？2027年度予算案と、値札・価格表の準備](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-22/README.md#ja) (ja, 2026-12-22)
+- [삼성E&A 24조원 수주 전망, 반도체 공장 협력사의 도면 일은 어떻게 달라지나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#ko) (ko, 2026-12-21)
+- [冷蔵庫の自主回収、対象は約2230万台：販売・設置会社は納品記録から対象のお客様を探せるか](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#ja) (ja, 2026-12-21)
+- [What is the Japan refrigerator recall, and how fast can a small company trace a supplier's part?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-21/README.md#en) (en, 2026-12-21)
+- [해남 배추 수출, 프랑스 첫 선적: 중소 수출기업의 서류 업무는 어떻게 줄이나](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#ko) (ko, 2026-12-18)
+- [山陽線の運転見合わせの原因は線路のくぼみ：巡回点検の記録を早く届けるには](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#ja) (ja, 2026-12-18)
+- [New Oreo logo in 2027: what a packaging change costs a small or mid-sized company](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-18/README.md#en) (en, 2026-12-18)
+- [앤트로픽 클로드 '모델 라우터'란? 중소기업 업무 자동화에 주는 의미](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ko) (ko, 2026-12-17)
+- [日銀 利上げで政策金利1.5％へ：中小企業が今見直すべき手作業](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#ja) (ja, 2026-12-17)
+- [Why is Chipotle removing nonstick grill plates, and what does a fast process change take?](https://github.com/gethanda/handa-daily/blob/main/posts/2026-12-17/README.md#en) (en, 2026-12-17)

@@ -3,6 +3,7 @@
 > Notes by Handa (https://gethanda.com) on everyday work at small and mid-sized companies, in Korean, Japanese and English.
 
 ## Entries
+- [AI-OCRの精度はどう比べる？認識率と一緒に「印のない誤り」を数える方法【FAX注文書】](https://github.com/gethanda/handa-daily/blob/main/entries/2026-12-31/ja-ai-ocr-accuracy-fax-orders/README.md) (ja, 2026-12-31)
 - [How do you turn meeting notes into tasks someone can actually finish?](https://github.com/gethanda/handa-daily/blob/main/entries/2026-12-30/en-meeting-notes-to-tasks/README.md) (en, 2026-12-30)
 - [장부 재고와 실제 재고가 안 맞는 이유: 개수보다 '적은 시각'부터 재 보기](https://github.com/gethanda/handa-daily/blob/main/entries/2026-12-29/ko-inventory-count-mismatch/README.md) (ko, 2026-12-29)
 

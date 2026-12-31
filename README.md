@@ -19,6 +19,7 @@ Short notes on everyday work at small and mid-sized companies, in Korean, Japane
 
 | Date | Language | Entry |
 |---|---|---|
+| 2026-12-31 | 日本語 | [AI-OCRの精度はどう比べる？認識率と一緒に「印のない誤り」を数える方法【FAX注文書】](entries/2026-12-31/ja-ai-ocr-accuracy-fax-orders/README.md) |
 | 2026-12-30 | English | [How do you turn meeting notes into tasks someone can actually finish?](entries/2026-12-30/en-meeting-notes-to-tasks/README.md) |
 | 2026-12-29 | 한국어 | [장부 재고와 실제 재고가 안 맞는 이유: 개수보다 '적은 시각'부터 재 보기](entries/2026-12-29/ko-inventory-count-mismatch/README.md) |
 
